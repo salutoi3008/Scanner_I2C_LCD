@@ -46,4 +46,4 @@ Scanner_I2C_LCD/
 
 ## Auteur
 
-Enzo – BTS CIEL 2, Lycée Paul Langevin – 2026-2027
+Enzo – BTS CIEL 2, Lycée Paul Langevin, année : 2026-2027
