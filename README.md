@@ -11,11 +11,11 @@ Proposer un circuit imprimé prêt à être fabriqué :
 - une seule face de pistes (et éventuellement quelques ponts)
 - format Eurocard sans connecteur de rack
 - sérigraphie complète (nom du concepteur, du fichier, date)
-- routage à la main, en brouillant les pistes (approche « cyber »)
+- routage à la main, en brouillant les pistes 
 - composants brasés sur le PCB, selon la nomenclature imposée
 - points de test placés judicieusement
 
-## Nomenclature de base
+## Nomenclature de base imposée
 
 | Désignation | Valeur | Quantité |
 |---|---|---|
