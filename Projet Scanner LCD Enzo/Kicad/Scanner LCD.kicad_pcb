@@ -121,7 +121,7 @@
 		(property "Reference" "TP5"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "2ac83232-a76f-4a13-a4a2-1fbdb15418d6")
+			(uuid "05b11cd3-f160-4968-93ba-77e7a94ce8cd")
 			(effects
 				(font
 					(size 1 1)
@@ -132,7 +132,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "ee152cb2-cbf8-440c-8af5-e85a9ae1a62c")
+			(uuid "2a605dbc-2077-43e1-a583-3e24997467e8")
 			(effects
 				(font
 					(size 1 1)
@@ -145,7 +145,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef74d5eb-2ee6-488a-b125-f396f1aa6e18")
+			(uuid "6384fc1e-c899-4dfa-99be-184ca33e6953")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -158,7 +158,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ed2652d-02fa-401d-817a-f0109eafaaa6")
+			(uuid "da1aeb1e-0913-4821-b814-170092b00fb7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -284,7 +284,7 @@
 		(property "Reference" "R1"
 			(at 6.35 -2.72 0)
 			(layer "F.SilkS")
-			(uuid "dbc69b9b-1c23-457b-afba-5913090d6f10")
+			(uuid "2f8123b9-94ce-4691-bfb8-322cae3a5fe8")
 			(effects
 				(font
 					(size 1 1)
@@ -295,7 +295,7 @@
 		(property "Value" "4700"
 			(at 6.35 2.72 0)
 			(layer "F.Fab")
-			(uuid "87420fe6-782d-4a85-bf95-8bd07f710b3a")
+			(uuid "9486417f-e213-499b-bf50-e2047dbabec3")
 			(effects
 				(font
 					(size 1 1)
@@ -307,7 +307,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b500dd4-f2f7-4ca2-932c-5e7289a349a9")
+			(uuid "7d771f0a-e312-4685-902b-9ee9971ee930")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -319,7 +319,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "266726ea-b196-46c5-860a-6a12107d7456")
+			(uuid "17f50d7b-faf9-4917-b43b-92c912060990")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -458,7 +458,7 @@
 		(property "Reference" "J1"
 			(at 4 -3.55 90)
 			(layer "F.SilkS")
-			(uuid "863ca32e-e361-49a7-924e-a9c4b8b364b0")
+			(uuid "966f63fe-4748-476d-a8d8-1d47d3b97a8d")
 			(effects
 				(font
 					(size 1 1)
@@ -469,7 +469,7 @@
 		(property "Value" "Conn_01x04_Pin"
 			(at 4.05 4.35 90)
 			(layer "F.Fab")
-			(uuid "ff03a211-550f-4f9e-ae64-81a317e5b173")
+			(uuid "d995e6af-12cb-44c8-851d-27101588cc99")
 			(effects
 				(font
 					(size 1 1)
@@ -482,7 +482,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "af7b6c17-a3c0-45a0-beb3-e5749c43ecb0")
+			(uuid "9647f192-b232-49e8-9e0a-63822609bc8b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -495,7 +495,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e887e890-96ec-4e7a-8a76-a0372502ea04")
+			(uuid "566da4ba-2048-49f1-88cb-c5a4721b1c9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -802,7 +802,7 @@
 		(property "Reference" "C1"
 			(at -2.565 -0.04 0)
 			(layer "F.SilkS")
-			(uuid "49935804-51c1-4129-a0eb-717b62a0436f")
+			(uuid "c68d0f95-c0ec-468d-92d5-9de89ebcf67e")
 			(effects
 				(font
 					(size 1 1)
@@ -813,7 +813,7 @@
 		(property "Value" "100nF"
 			(at 1.25 2.3 0)
 			(layer "F.Fab")
-			(uuid "dcc3e7a0-9cc4-458d-b363-a82aab3c0a7a")
+			(uuid "ff07a5e7-3a18-4646-b405-20b2d10c5347")
 			(effects
 				(font
 					(size 1 1)
@@ -825,7 +825,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8dc87b9e-c4e8-4d38-99c4-d98b76a9cf78")
+			(uuid "b91e1cb5-bd41-42d2-8bfb-4671ccc66eb9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -837,7 +837,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "828db26a-753f-4a4b-987c-bc118de247ac")
+			(uuid "82b885ab-d5bb-474e-bd7e-1d368ad974ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -985,7 +985,7 @@
 		(property "Reference" "R3"
 			(at 6.35 -2.72 90)
 			(layer "F.SilkS")
-			(uuid "b1604dfd-995e-4175-a5c9-0e8abcf895b4")
+			(uuid "0e0de6d9-47a2-49e2-96dd-045cead12238")
 			(effects
 				(font
 					(size 1 1)
@@ -996,7 +996,7 @@
 		(property "Value" "0"
 			(at 6.35 2.72 90)
 			(layer "F.Fab")
-			(uuid "4b099356-af1c-450c-95d5-38355edfa9db")
+			(uuid "7aced86a-1a3f-4591-a1ce-49d52919df3f")
 			(effects
 				(font
 					(size 1 1)
@@ -1008,7 +1008,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "54603fe2-bf97-48ed-9ce4-ca675bbffb5f")
+			(uuid "3c08ae00-d086-4097-9e72-cd05502b0fd4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1020,7 +1020,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fc6b39ca-3e11-4ea4-ac70-43160d3c4eea")
+			(uuid "88675c5d-5b64-4a3f-9e40-eb8db0c141c3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1159,7 +1159,7 @@
 		(property "Reference" "TP2"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "bc1e4f95-4134-46b3-9a75-4d72ead07966")
+			(uuid "d093ab19-7aa3-4991-8f9c-36fdf38e25b3")
 			(effects
 				(font
 					(size 1 1)
@@ -1170,7 +1170,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "3217a4cc-13b3-4864-b988-a23e79922acc")
+			(uuid "b524f469-daf4-4aa1-8152-657be5d76e65")
 			(effects
 				(font
 					(size 1 1)
@@ -1183,7 +1183,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "21cc17e4-1c3a-4e62-9d7b-e4daf906428f")
+			(uuid "653b33e1-628e-4e58-8cc8-a645ad5369f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1196,7 +1196,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d20d80a-d337-4fa7-a3ee-45044599a790")
+			(uuid "ce831254-8a04-4b20-b172-b4d7233f045c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1322,7 +1322,7 @@
 		(property "Reference" "TP4"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "e7d6cbbb-5ba0-454d-8b56-00435afedb8c")
+			(uuid "a1f9031e-d38c-4ede-a943-4d8a7992994d")
 			(effects
 				(font
 					(size 1 1)
@@ -1333,7 +1333,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "7e03a536-d965-4241-9ed7-040a27a3cf6e")
+			(uuid "b642bdfb-e043-406e-a775-075d3880653e")
 			(effects
 				(font
 					(size 1 1)
@@ -1346,7 +1346,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "83ce02e8-a3f7-4f24-be1b-1b1e85aed97b")
+			(uuid "26894885-196c-4f0d-9f39-4659164db703")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1359,7 +1359,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d526d41-7d5d-4d78-98a5-af36ea161344")
+			(uuid "b259fa26-a6e3-43a0-97d0-09cfa2fdd58f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1485,7 +1485,7 @@
 		(property "Reference" "D1"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "435a4d11-ff26-4ebd-b089-0cb97ed32969")
+			(uuid "f38ad4d8-5e37-4183-9f48-9ff750d78429")
 			(effects
 				(font
 					(size 1 1)
@@ -1496,7 +1496,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "0a4821b4-05f6-4aca-a592-544e65ed3d35")
+			(uuid "04d8832e-38a7-4f53-905f-09ce8092b249")
 			(effects
 				(font
 					(size 1 1)
@@ -1508,7 +1508,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57f3e1ba-f899-4891-9e39-5d5cf2872f32")
+			(uuid "c0fa7fbd-fd3c-458f-a57f-0cc5fa5c5c28")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1520,7 +1520,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a02d29be-1912-4b81-a7ea-7c2600d9bf30")
+			(uuid "bc6d4beb-628f-404e-911c-e464c11a2af6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1708,7 +1708,7 @@
 		(property "Reference" "TP7"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "774ff97f-48f8-45db-a9c1-291fc6f1ef77")
+			(uuid "2879bd82-a779-4d80-b121-247b52c0919f")
 			(effects
 				(font
 					(size 1 1)
@@ -1719,7 +1719,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "3d890b74-c86e-4eb7-a43d-007865bbeb16")
+			(uuid "38212453-c281-4bfc-8983-36e1a852cb21")
 			(effects
 				(font
 					(size 1 1)
@@ -1732,7 +1732,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c2a7148-e3da-43df-9dfc-0b1f1d98847e")
+			(uuid "eb2af06f-8c03-4247-8556-77dee81bf560")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1745,7 +1745,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c60fca9a-50d5-4e35-b620-408f6864157c")
+			(uuid "dc92fac7-665d-4679-a8cf-681a68be7029")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1870,7 +1870,7 @@
 			(at 42.5 14.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "20f9ce50-47a1-4da8-a90a-18ff73cdf2bc")
+			(uuid "2e2b48f1-57ec-4d53-beac-1d6f4e7e9c70")
 			(effects
 				(font
 					(size 1 1)
@@ -1883,7 +1883,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b268826b-a2b1-4839-902f-269838f3e593")
+			(uuid "22f90ce2-90ce-475f-b2ab-49ac55a2fae6")
 			(effects
 				(font
 					(size 1 1)
@@ -1896,7 +1896,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66c22026-39fa-48cb-a372-5eecfa5c172e")
+			(uuid "dfb21469-016b-4a43-8e6e-dd891c5280aa")
 			(effects
 				(font
 					(size 1 1)
@@ -1909,7 +1909,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3226d19d-a4a6-46c4-93a3-6ba9e5acc7f5")
+			(uuid "eb89c02a-dd4c-4b55-9312-3eb71355b2b9")
 			(effects
 				(font
 					(size 1 1)
@@ -2130,7 +2130,7 @@
 		(property "Reference" "R4"
 			(at 6.35 -2.72 0)
 			(layer "F.SilkS")
-			(uuid "c16968d4-962c-451a-b34b-80e208fd40ff")
+			(uuid "159d1e41-f03d-450b-a778-d4100ab3c628")
 			(effects
 				(font
 					(size 1 1)
@@ -2141,7 +2141,7 @@
 		(property "Value" "150"
 			(at 6.35 2.72 0)
 			(layer "F.Fab")
-			(uuid "309b662e-02cc-451f-ad6f-73c290f1af64")
+			(uuid "5186fde6-dcee-4974-9573-8fc99b258aa7")
 			(effects
 				(font
 					(size 1 1)
@@ -2153,7 +2153,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cccae057-ba13-4464-b801-bb86c447cc56")
+			(uuid "b1a2de21-4dc8-4b52-836f-42969043ab0d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2165,7 +2165,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80b2dcd4-682d-416e-b390-494e0b9a977c")
+			(uuid "745da48f-442c-40a8-8bec-27db2297eea0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2304,7 +2304,7 @@
 		(property "Reference" "R2"
 			(at 6.35 -2.72 0)
 			(layer "F.SilkS")
-			(uuid "e33c7c33-050f-4bd8-ae35-f7376f517da6")
+			(uuid "bf25cbd2-f538-432b-b7c6-a15f056e9bff")
 			(effects
 				(font
 					(size 1 1)
@@ -2315,7 +2315,7 @@
 		(property "Value" "4700"
 			(at 6.35 2.72 0)
 			(layer "F.Fab")
-			(uuid "2fce4b97-47e7-414a-a14b-30888e5a978b")
+			(uuid "be59808c-a63a-4ffb-a6b6-c06331068ea3")
 			(effects
 				(font
 					(size 1 1)
@@ -2327,7 +2327,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9001f18b-50a8-4773-8b21-ffbf4ffdc874")
+			(uuid "9178dfa0-bc9a-45de-922a-4bdafe2ab3f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2339,7 +2339,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cca5b66-dda0-4f42-bfc7-fa326947f4ad")
+			(uuid "6c4bf8b7-59d4-48b1-b9e2-e8fb82485304")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2478,7 +2478,7 @@
 		(property "Reference" "U1"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "ba558bda-12d0-4ef1-87ad-77c51b0b1f12")
+			(uuid "e08e6cc4-e01f-490d-ba03-792c1ccc71ca")
 			(effects
 				(font
 					(size 1 1)
@@ -2489,7 +2489,7 @@
 		(property "Value" "ATtiny84"
 			(at 3.81 17.57 0)
 			(layer "F.Fab")
-			(uuid "e1e9d834-ffc1-4e82-9371-f29527cdce1e")
+			(uuid "4f64e244-c692-49fe-828f-e894c8350fca")
 			(effects
 				(font
 					(size 1 1)
@@ -2501,7 +2501,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11296c1d-2abb-47f7-8079-04cd5b9fc3ba")
+			(uuid "4dd903b1-2105-462c-9196-a692654ff567")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2513,7 +2513,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35e71c8b-f816-4b0c-8614-6d78646af4b7")
+			(uuid "491deeb5-1694-4c47-986c-99640374b8b5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2836,7 +2836,7 @@
 		(property "Reference" "J2"
 			(at 2.84 -6.02 90)
 			(layer "F.SilkS")
-			(uuid "fa7423ab-571a-4ad6-aed7-079f8f5e8d91")
+			(uuid "573f0a36-49cc-465e-97fb-8ba204b29e41")
 			(effects
 				(font
 					(size 1 1)
@@ -2847,7 +2847,7 @@
 		(property "Value" "Screw_Terminal_01x02"
 			(at 2.84 6.47 90)
 			(layer "F.Fab")
-			(uuid "73e063d9-9cca-4ee3-9b52-ec3a29b20210")
+			(uuid "63125e9d-9057-43a3-8300-c612d809688e")
 			(effects
 				(font
 					(size 1 1)
@@ -2859,7 +2859,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8e38abf4-6288-4f41-a452-1d58a6e158fc")
+			(uuid "d8bbc6b7-c39a-42bb-9362-d46720d0bafe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2871,7 +2871,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5cc7e4b6-153f-4c22-81a0-d1f8abc4bef9")
+			(uuid "452fcffa-801a-4aaa-bafd-9d05ecd5e469")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3165,7 +3165,7 @@
 		(property "Reference" "TP3"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "b1f7d897-79bd-418d-9f2d-59251117168f")
+			(uuid "74b0b1d2-62a2-4d0a-8b44-d0c460b63e04")
 			(effects
 				(font
 					(size 1 1)
@@ -3176,7 +3176,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "65fbac09-75e3-4466-814d-198317f59cd7")
+			(uuid "ed472e77-c114-41be-9d00-933b88f05768")
 			(effects
 				(font
 					(size 1 1)
@@ -3189,7 +3189,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2ad36703-4843-4570-aa12-35f73cf5e695")
+			(uuid "5960b8e8-ac86-441c-b229-5454905314ec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3202,7 +3202,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb58fcef-21e0-4e70-9638-24f7f7543684")
+			(uuid "67753071-dbb2-4f0f-b59a-656422323ca9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3328,7 +3328,7 @@
 		(property "Reference" "TP6"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "e9ca4557-a380-4f22-98e9-53c8ceda38fc")
+			(uuid "e98ee6b5-d201-48d1-9486-c03a7e926905")
 			(effects
 				(font
 					(size 1 1)
@@ -3339,7 +3339,7 @@
 		(property "Value" "TestPoint"
 			(at 1.5 2 0)
 			(layer "F.Fab")
-			(uuid "54584187-b9ac-4adc-81f1-a7201b9e4467")
+			(uuid "2c2f89eb-20b5-4164-8d55-85a138a017da")
 			(effects
 				(font
 					(size 1 1)
@@ -3352,7 +3352,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "964325d6-7408-49da-958e-f3ab7160af20")
+			(uuid "8924bef3-83a2-455b-a4f5-652d4a9ee921")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3365,7 +3365,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c8767b9c-7bae-45d1-8fbd-a7f2c404038c")
+			(uuid "26d94880-3d35-4139-9cb1-d51c77313049")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3491,7 +3491,7 @@
 		(property "Reference" "TP1"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "47240df4-10d2-4561-8d92-c6254a859310")
+			(uuid "f8c45203-1a8f-485e-be09-44bf338ac6c9")
 			(effects
 				(font
 					(size 1 1)
@@ -3502,7 +3502,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "ae1b7f18-bd7c-4820-8aa5-bda141fa0dcc")
+			(uuid "e6f0b9da-f3e9-4bdc-9d39-aaff54077d3a")
 			(effects
 				(font
 					(size 1 1)
@@ -3515,7 +3515,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba0d244e-ce6a-42e3-a6aa-81b2dbb3c2ff")
+			(uuid "41551f96-d563-46cd-9fe8-982caef93d50")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3528,7 +3528,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ed58db2-47cf-4ecb-a61f-d594efb42053")
+			(uuid "c4892479-7aff-4633-b536-01e883c68745")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3654,7 +3654,7 @@
 		(property "Reference" "SW1"
 			(at 3.25 -2 180)
 			(layer "F.SilkS")
-			(uuid "4835abca-61c0-4d38-82ef-810d655e3e9c")
+			(uuid "0e1a8042-ac03-40b4-af01-4a097b9fcaa2")
 			(effects
 				(font
 					(size 1 1)
@@ -3665,7 +3665,7 @@
 		(property "Value" "SW_MEC_5G"
 			(at 3.75 6.7 180)
 			(layer "F.Fab")
-			(uuid "ee3e18b1-9e78-4290-9c47-7b879209c8ad")
+			(uuid "c74a5228-0e8d-44b3-aa38-4c16f6cc0e41")
 			(effects
 				(font
 					(size 1 1)
@@ -3678,7 +3678,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63919a73-52f9-4770-a0b3-2acefb09c3cc")
+			(uuid "1fa3b770-35a0-442c-b096-0d4c7b863a28")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3691,7 +3691,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d72f2cb6-98e9-48aa-92fb-87575fc6227e")
+			(uuid "127956b5-0a2e-4c59-9915-48a7d5cf6715")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4002,7 +4002,7 @@
 		(property "Reference" "RV1"
 			(at 0 -3.25 0)
 			(layer "F.SilkS")
-			(uuid "7018d092-3e26-41b2-af0b-c0dd555ed142")
+			(uuid "c3447b65-da6f-4344-af2f-1cc9d0b7b3d5")
 			(effects
 				(font
 					(size 1 1)
@@ -4013,7 +4013,7 @@
 		(property "Value" "10k"
 			(at 0 13.25 0)
 			(layer "F.Fab")
-			(uuid "af5608d0-eeb2-4a84-b8e9-1d63b95a0aaf")
+			(uuid "89199a4b-5063-446f-9e5f-c5693ee251f4")
 			(effects
 				(font
 					(size 1 1)
@@ -4025,7 +4025,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c1f7bff-89b7-4e60-9dd7-52094f6a7f36")
+			(uuid "25bbb7cb-4e68-4a99-a530-a4100db47ddd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4037,7 +4037,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7a80b3b0-ea22-4ecf-a780-157f285b3454")
+			(uuid "639c5bcf-a0f2-4605-a1ba-62fd2d11389f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4265,10 +4265,10 @@
 		(end 226 141)
 		(stroke
 			(width 0.1)
-			(type default)
+			(type solid)
 		)
 		(fill no)
-		(layer "Dwgs.User")
+		(layer "Edge.Cuts")
 		(uuid "7e9c90c6-0ee9-4a3b-ad1d-6f5a8fc78d7e")
 	)
 	(image
