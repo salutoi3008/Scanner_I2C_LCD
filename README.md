@@ -31,6 +31,7 @@ Proposer un circuit imprimé prêt à être fabriqué :
 ```
 Scanner_I2C_LCD/
 ├── README.md
+├── Gitignore
 ├── docs/                 Sujet du projet et datasheets
 ├── kicad/                Projet KiCad (schéma + PCB)
 ├── simulation/           Projet SimulIDE et captures
