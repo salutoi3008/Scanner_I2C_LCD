@@ -1,0 +1,2435 @@
+
+C:\Users\ELETHI~1\AppData\Local\Temp\arduino_build_956587/Scanner_I2C.ino.elf:     file format elf32-avr
+
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+__vectors():
+   0:	29 c0       	rjmp	.+82     	; 0x54 <__ctors_end>
+   2:	4d c0       	rjmp	.+154    	; 0x9e <__bad_interrupt>
+   4:	4c c0       	rjmp	.+152    	; 0x9e <__bad_interrupt>
+   6:	4b c0       	rjmp	.+150    	; 0x9e <__bad_interrupt>
+   8:	4a c0       	rjmp	.+148    	; 0x9e <__bad_interrupt>
+   a:	49 c0       	rjmp	.+146    	; 0x9e <__bad_interrupt>
+   c:	48 c0       	rjmp	.+144    	; 0x9e <__bad_interrupt>
+   e:	47 c0       	rjmp	.+142    	; 0x9e <__bad_interrupt>
+  10:	46 c0       	rjmp	.+140    	; 0x9e <__bad_interrupt>
+  12:	45 c0       	rjmp	.+138    	; 0x9e <__bad_interrupt>
+  14:	44 c0       	rjmp	.+136    	; 0x9e <__bad_interrupt>
+  16:	39 c2       	rjmp	.+1138   	; 0x48a <__vector_11>
+  18:	42 c0       	rjmp	.+132    	; 0x9e <__bad_interrupt>
+  1a:	41 c0       	rjmp	.+130    	; 0x9e <__bad_interrupt>
+  1c:	40 c0       	rjmp	.+128    	; 0x9e <__bad_interrupt>
+  1e:	f9 c2       	rjmp	.+1522   	; 0x612 <__vector_15>
+  20:	7e c2       	rjmp	.+1276   	; 0x51e <__vector_16>
+
+00000022 <__trampolines_end>:
+__trampolines_start():
+  22:	00 00       	nop
+  24:	00 00       	nop
+  26:	00 04       	cpc	r0, r0
+  28:	03 02       	muls	r16, r19
+  2a:	01 00       	.word	0x0001	; ????
+	...
+
+0000002e <port_to_output_PGM>:
+  2e:	00 00 3b 00 38 00                                   ..;.8.
+
+00000034 <port_to_mode_PGM>:
+  34:	00 00 3a 00 37 00                                   ..:.7.
+
+0000003a <digital_pin_to_port_PGM>:
+  3a:	01 01 01 01 01 01 01 01 02 02 02 02                 ............
+
+00000046 <digital_pin_to_bit_mask_PGM>:
+  46:	01 02 04 08 10 20 40 80 04 02 01 08                 ..... @.....
+
+00000052 <__ctors_start>:
+__ctors_start():
+  52:	02 04       	cpc	r0, r2
+
+00000054 <__ctors_end>:
+__dtors_end():
+  54:	11 24       	eor	r1, r1
+  56:	1f be       	out	0x3f, r1	; 63
+  58:	cf e5       	ldi	r28, 0x5F	; 95
+  5a:	d2 e0       	ldi	r29, 0x02	; 2
+  5c:	de bf       	out	0x3e, r29	; 62
+  5e:	cd bf       	out	0x3d, r28	; 61
+
+00000060 <__do_clear_bss>:
+__do_clear_bss():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2441
+  60:	20 e0       	ldi	r18, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2442
+  62:	ac e9       	ldi	r26, 0x9C	; 156
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2443
+  64:	b0 e0       	ldi	r27, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2444
+  66:	01 c0       	rjmp	.+2      	; 0x6a <.do_clear_bss_start>
+
+00000068 <.do_clear_bss_loop>:
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2446
+  68:	1d 92       	st	X+, r1
+
+0000006a <.do_clear_bss_start>:
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2448
+  6a:	a4 3e       	cpi	r26, 0xE4	; 228
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2449
+  6c:	b2 07       	cpc	r27, r18
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2450
+  6e:	e1 f7       	brne	.-8      	; 0x68 <.do_clear_bss_loop>
+
+00000070 <__do_copy_data>:
+__do_copy_data():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2409
+  70:	10 e0       	ldi	r17, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2410
+  72:	a0 e6       	ldi	r26, 0x60	; 96
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2411
+  74:	b0 e0       	ldi	r27, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2412
+  76:	ec e4       	ldi	r30, 0x4C	; 76
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2413
+  78:	f8 e0       	ldi	r31, 0x08	; 8
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2414
+  7a:	02 c0       	rjmp	.+4      	; 0x80 <__do_copy_data+0x10>
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2417
+  7c:	05 90       	lpm	r0, Z+
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2422
+  7e:	0d 92       	st	X+, r0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2424
+  80:	ac 39       	cpi	r26, 0x9C	; 156
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2425
+  82:	b1 07       	cpc	r27, r17
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2426
+  84:	d9 f7       	brne	.-10     	; 0x7c <__do_copy_data+0xc>
+
+00000086 <__do_global_ctors>:
+__do_global_ctors():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2466
+  86:	10 e0       	ldi	r17, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2467
+  88:	ca e2       	ldi	r28, 0x2A	; 42
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2468
+  8a:	d0 e0       	ldi	r29, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2472
+  8c:	03 c0       	rjmp	.+6      	; 0x94 <__do_global_ctors+0xe>
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2474
+  8e:	21 97       	sbiw	r28, 0x01	; 1
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2480
+  90:	fe 01       	movw	r30, r28
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2481
+  92:	d4 d3       	rcall	.+1960   	; 0x83c <__tablejump2__>
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2483
+  94:	c9 32       	cpi	r28, 0x29	; 41
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2484
+  96:	d1 07       	cpc	r29, r17
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2489
+  98:	d1 f7       	brne	.-12     	; 0x8e <__do_global_ctors+0x8>
+  9a:	d4 d2       	rcall	.+1448   	; 0x644 <main>
+  9c:	d5 c3       	rjmp	.+1962   	; 0x848 <_exit>
+
+0000009e <__bad_interrupt>:
+__vector_1():
+  9e:	b0 cf       	rjmp	.-160    	; 0x0 <__vectors>
+
+000000a0 <Print::write(unsigned char const*, unsigned int)>:
+write():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.cpp:34
+
+// Public Methods //////////////////////////////////////////////////////////////
+
+/* default implementation: may be overridden */
+size_t Print::write(const uint8_t *buffer, size_t size)
+{
+  a0:	cf 92       	push	r12
+  a2:	df 92       	push	r13
+  a4:	ef 92       	push	r14
+  a6:	ff 92       	push	r15
+  a8:	0f 93       	push	r16
+  aa:	1f 93       	push	r17
+  ac:	cf 93       	push	r28
+  ae:	df 93       	push	r29
+  b0:	6c 01       	movw	r12, r24
+  b2:	eb 01       	movw	r28, r22
+  b4:	7b 01       	movw	r14, r22
+  b6:	e4 0e       	add	r14, r20
+  b8:	f5 1e       	adc	r15, r21
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.cpp:35
+  size_t n = 0;
+  ba:	10 e0       	ldi	r17, 0x00	; 0
+  bc:	00 e0       	ldi	r16, 0x00	; 0
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.cpp:36
+  while (size--) {
+  be:	ce 15       	cp	r28, r14
+  c0:	df 05       	cpc	r29, r15
+  c2:	61 f0       	breq	.+24     	; 0xdc <Print::write(unsigned char const*, unsigned int)+0x3c>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.cpp:37
+    n += write(*buffer++);
+  c4:	69 91       	ld	r22, Y+
+  c6:	d6 01       	movw	r26, r12
+  c8:	ed 91       	ld	r30, X+
+  ca:	fc 91       	ld	r31, X
+  cc:	01 90       	ld	r0, Z+
+  ce:	f0 81       	ld	r31, Z
+  d0:	e0 2d       	mov	r30, r0
+  d2:	c6 01       	movw	r24, r12
+  d4:	09 95       	icall
+  d6:	08 0f       	add	r16, r24
+  d8:	19 1f       	adc	r17, r25
+  da:	f1 cf       	rjmp	.-30     	; 0xbe <Print::write(unsigned char const*, unsigned int)+0x1e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.cpp:40
+  }
+  return n;
+}
+  dc:	c8 01       	movw	r24, r16
+  de:	df 91       	pop	r29
+  e0:	cf 91       	pop	r28
+  e2:	1f 91       	pop	r17
+  e4:	0f 91       	pop	r16
+  e6:	ff 90       	pop	r15
+  e8:	ef 90       	pop	r14
+  ea:	df 90       	pop	r13
+  ec:	cf 90       	pop	r12
+  ee:	08 95       	ret
+
+000000f0 <micros>:
+micros():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:360
+    unsigned int r; // needed for some frequencies, optimized away otherwise
+    unsigned char f; // temporary storage for millis fraction counter
+    unsigned char q = 0; // record whether an overflow is flagged
+#endif
+    unsigned long m;
+    uint8_t t, oldSREG = SREG;
+  f0:	3f b7       	in	r19, 0x3f	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:362
+
+    cli();
+  f2:	f8 94       	cli
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:367
+#ifdef CORRECT_EXACT_MICROS
+    m = millis_timer_millis;
+    f = millis_timer_fract;
+#else
+    m = millis_timer_overflow_count;
+  f4:	80 91 c6 00 	lds	r24, 0x00C6	; 0x8000c6 <millis_timer_overflow_count>
+  f8:	90 91 c7 00 	lds	r25, 0x00C7	; 0x8000c7 <millis_timer_overflow_count+0x1>
+  fc:	a0 91 c8 00 	lds	r26, 0x00C8	; 0x8000c8 <millis_timer_overflow_count+0x2>
+ 100:	b0 91 c9 00 	lds	r27, 0x00C9	; 0x8000c9 <millis_timer_overflow_count+0x3>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:370
+#endif
+  #if defined(TCNT0) && (TIMER_TO_USE_FOR_MILLIS == 0) && !defined(TCW0)
+    t = TCNT0;
+ 104:	22 b7       	in	r18, 0x32	; 50
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:382
+  #else
+    #error "Millis()/Micros() timer not defined"
+  #endif
+
+  #if defined(TIFR0) && (TIMER_TO_USE_FOR_MILLIS == 0)
+    if ((TIFR0 & _BV(TOV0)) && (t < 255))
+ 106:	08 b6       	in	r0, 0x38	; 56
+ 108:	00 fe       	sbrs	r0, 0
+ 10a:	05 c0       	rjmp	.+10     	; 0x116 <micros+0x26>
+ 10c:	2f 3f       	cpi	r18, 0xFF	; 255
+ 10e:	19 f0       	breq	.+6      	; 0x116 <micros+0x26>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:384
+    #ifndef CORRECT_EXACT_MICROS
+      m++;
+ 110:	01 96       	adiw	r24, 0x01	; 1
+ 112:	a1 1d       	adc	r26, r1
+ 114:	b1 1d       	adc	r27, r1
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:411
+    #else
+      q = 1;
+    #endif
+  #endif
+
+    SREG = oldSREG;
+ 116:	3f bf       	out	0x3f, r19	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:453
+  #else
+  #if F_CPU < 1000000L
+    return ((m << 8) + t) * MillisTimer_Prescale_Value * (1000000L/F_CPU);
+  #else
+    #if (MillisTimer_Prescale_Value % clockCyclesPerMicrosecond() == 0 && (F_CPU % 1000000 == 0 )) // Can we just do it the naive way? If so great!
+      return ((m << 8) + t) * (MillisTimer_Prescale_Value / clockCyclesPerMicrosecond());
+ 118:	ba 2f       	mov	r27, r26
+ 11a:	a9 2f       	mov	r26, r25
+ 11c:	98 2f       	mov	r25, r24
+ 11e:	88 27       	eor	r24, r24
+ 120:	bc 01       	movw	r22, r24
+ 122:	cd 01       	movw	r24, r26
+ 124:	62 0f       	add	r22, r18
+ 126:	71 1d       	adc	r23, r1
+ 128:	81 1d       	adc	r24, r1
+ 12a:	91 1d       	adc	r25, r1
+ 12c:	43 e0       	ldi	r20, 0x03	; 3
+ 12e:	66 0f       	add	r22, r22
+ 130:	77 1f       	adc	r23, r23
+ 132:	88 1f       	adc	r24, r24
+ 134:	99 1f       	adc	r25, r25
+ 136:	4a 95       	dec	r20
+ 138:	d1 f7       	brne	.-12     	; 0x12e <micros+0x3e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:508
+      //return ((m << 8 )/clockCyclesPerMicrosecond()* MillisTimer_Prescale_Value) + ((t+(((m<<8)%clockCyclesPerMicrosecond())) * MillisTimer_Prescale_Value / clockCyclesPerMicrosecond()));
+      return ((m << 8 )/clockCyclesPerMicrosecond()* MillisTimer_Prescale_Value) + (t * MillisTimer_Prescale_Value / clockCyclesPerMicrosecond());
+    #endif
+  #endif
+  #endif // !CORRECT_EXACT_MICROS
+  }
+ 13a:	08 95       	ret
+
+0000013c <USI_TWI_Master_Transfer>:
+USI_TWI_Master_Transfer():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:225
+ Data to be sent has to be placed into the USIDR prior to calling
+ this function. Data read, will be return'ed from the function.
+---------------------------------------------------------------*/
+unsigned char USI_TWI_Master_Transfer(unsigned char temp)
+{
+  USISR = temp;                                          // Set USISR according to temp.
+ 13c:	8e b9       	out	0x0e, r24	; 14
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+    can be achieved.
+*/
+void
+_delay_loop_1(uint8_t __count)
+{
+	__asm__ volatile (
+ 13e:	38 e2       	ldi	r19, 0x28	; 40
+USI_TWI_Master_Transfer():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:233
+         (1 << USIWM1) | (0 << USIWM0) |                 // Set USI in Two-wire mode.
+         (1 << USICS1) | (0 << USICS0) | (1 << USICLK) | // Software clock strobe as source.
+         (1 << USITC);                                   // Toggle Clock Port.
+  do {
+    if (USI_TWI_MASTER_SPEED) DELAY_T2TWI_FM; else DELAY_T2TWI;
+    USICR = temp; // Generate positive SCL edge.
+ 140:	8b e2       	ldi	r24, 0x2B	; 43
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 142:	20 e2       	ldi	r18, 0x20	; 32
+ 144:	93 2f       	mov	r25, r19
+ 146:	9a 95       	dec	r25
+ 148:	f1 f7       	brne	.-4      	; 0x146 <USI_TWI_Master_Transfer+0xa>
+USI_TWI_Master_Transfer():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:233
+ 14a:	8d b9       	out	0x0d, r24	; 13
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:234
+    while (!(PIN_USI_CL & (1 << PIN_USI_SCL)))
+ 14c:	cc 9b       	sbis	0x19, 4	; 25
+ 14e:	fe cf       	rjmp	.-4      	; 0x14c <USI_TWI_Master_Transfer+0x10>
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 150:	92 2f       	mov	r25, r18
+ 152:	9a 95       	dec	r25
+ 154:	f1 f7       	brne	.-4      	; 0x152 <USI_TWI_Master_Transfer+0x16>
+USI_TWI_Master_Transfer():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:237
+      ; // Wait for SCL to go high.
+    if (USI_TWI_MASTER_SPEED) DELAY_T4TWI_FM; else DELAY_T4TWI;
+    USICR = temp;                   // Generate negative SCL edge.
+ 156:	8d b9       	out	0x0d, r24	; 13
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:238
+  } while (!(USISR & (1 << USIOIF))); // Check for transfer complete.
+ 158:	76 9b       	sbis	0x0e, 6	; 14
+ 15a:	f4 cf       	rjmp	.-24     	; 0x144 <USI_TWI_Master_Transfer+0x8>
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 15c:	88 e2       	ldi	r24, 0x28	; 40
+ 15e:	8a 95       	dec	r24
+ 160:	f1 f7       	brne	.-4      	; 0x15e <USI_TWI_Master_Transfer+0x22>
+USI_TWI_Master_Transfer():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:241
+
+  if (USI_TWI_MASTER_SPEED) DELAY_T2TWI_FM; else DELAY_T2TWI;
+  temp  = USIDR;                 // Read out data.
+ 162:	8f b1       	in	r24, 0x0f	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:242
+  USIDR = 0xFF;                  // Release SDA.
+ 164:	9f ef       	ldi	r25, 0xFF	; 255
+ 166:	9f b9       	out	0x0f, r25	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:243
+  DDR_USI |= (1 << PIN_USI_SDA); // Enable SDA as output.
+ 168:	d6 9a       	sbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:246
+
+  return temp; // Return the data from the USIDR
+}
+ 16a:	08 95       	ret
+
+0000016c <pinMode.constprop.13>:
+pinMode():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:34
+#include "wiring_private.h"
+#include "pins_arduino.h"
+
+void pinMode(uint8_t pin, uint8_t mode)
+{
+  if (pin&128) {pin=analogInputToDigitalPin((pin&127));}
+ 16c:	87 fd       	sbrc	r24, 7
+ 16e:	8f 77       	andi	r24, 0x7F	; 127
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:35
+  uint8_t bit = digitalPinToBitMask(pin);
+ 170:	90 e0       	ldi	r25, 0x00	; 0
+ 172:	fc 01       	movw	r30, r24
+ 174:	ea 5b       	subi	r30, 0xBA	; 186
+ 176:	ff 4f       	sbci	r31, 0xFF	; 255
+ 178:	24 91       	lpm	r18, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:36
+  uint8_t port = digitalPinToPort(pin);
+ 17a:	86 5c       	subi	r24, 0xC6	; 198
+ 17c:	9f 4f       	sbci	r25, 0xFF	; 255
+ 17e:	fc 01       	movw	r30, r24
+ 180:	84 91       	lpm	r24, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:39
+  volatile uint8_t *reg, *out;
+
+  if (port == NOT_A_PIN) return;
+ 182:	88 23       	and	r24, r24
+ 184:	99 f0       	breq	.+38     	; 0x1ac <pinMode.constprop.13+0x40>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:41
+
+  reg = portModeRegister(port);
+ 186:	90 e0       	ldi	r25, 0x00	; 0
+ 188:	88 0f       	add	r24, r24
+ 18a:	99 1f       	adc	r25, r25
+ 18c:	fc 01       	movw	r30, r24
+ 18e:	ec 5c       	subi	r30, 0xCC	; 204
+ 190:	ff 4f       	sbci	r31, 0xFF	; 255
+ 192:	a5 91       	lpm	r26, Z+
+ 194:	b4 91       	lpm	r27, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:42
+  out = portOutputRegister(port);
+ 196:	fc 01       	movw	r30, r24
+ 198:	e2 5d       	subi	r30, 0xD2	; 210
+ 19a:	ff 4f       	sbci	r31, 0xFF	; 255
+ 19c:	85 91       	lpm	r24, Z+
+ 19e:	94 91       	lpm	r25, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:57
+                cli();
+    *reg &= ~bit;
+    *out |= bit;
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+ 1a0:	8f b7       	in	r24, 0x3f	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:58
+                cli();
+ 1a2:	f8 94       	cli
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:59
+    *reg |= bit;
+ 1a4:	ec 91       	ld	r30, X
+ 1a6:	e2 2b       	or	r30, r18
+ 1a8:	ec 93       	st	X, r30
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:60
+    SREG = oldSREG;
+ 1aa:	8f bf       	out	0x3f, r24	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:62
+  }
+}
+ 1ac:	08 95       	ret
+
+000001ae <digitalWrite>:
+digitalWrite():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:138
+  }
+}
+
+void digitalWrite(uint8_t pin, uint8_t val)
+{
+  if (pin&128) {pin=analogInputToDigitalPin((pin&127));}
+ 1ae:	87 fd       	sbrc	r24, 7
+ 1b0:	8f 77       	andi	r24, 0x7F	; 127
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:139
+  uint8_t timer = digitalPinToTimer(pin);
+ 1b2:	90 e0       	ldi	r25, 0x00	; 0
+ 1b4:	fc 01       	movw	r30, r24
+ 1b6:	ee 5d       	subi	r30, 0xDE	; 222
+ 1b8:	ff 4f       	sbci	r31, 0xFF	; 255
+ 1ba:	34 91       	lpm	r19, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:140
+  uint8_t bit = digitalPinToBitMask(pin);
+ 1bc:	fc 01       	movw	r30, r24
+ 1be:	ea 5b       	subi	r30, 0xBA	; 186
+ 1c0:	ff 4f       	sbci	r31, 0xFF	; 255
+ 1c2:	24 91       	lpm	r18, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:141
+  uint8_t port = digitalPinToPort(pin);
+ 1c4:	fc 01       	movw	r30, r24
+ 1c6:	e6 5c       	subi	r30, 0xC6	; 198
+ 1c8:	ff 4f       	sbci	r31, 0xFF	; 255
+ 1ca:	e4 91       	lpm	r30, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:144
+  volatile uint8_t *out;
+
+  if (port == NOT_A_PIN) return;
+ 1cc:	ee 23       	and	r30, r30
+ 1ce:	b9 f0       	breq	.+46     	; 0x1fe <digitalWrite+0x50>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:148
+
+  // If the pin that support PWM output, we need to turn it off
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+ 1d0:	33 23       	and	r19, r19
+ 1d2:	29 f0       	breq	.+10     	; 0x1de <digitalWrite+0x30>
+turnOffPWM():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:67
+}
+
+static void turnOffPWM(uint8_t timer)
+{
+  #if defined(TCCR0A) && defined(COM0A1)
+    if( timer == TIMER0A){
+ 1d4:	31 30       	cpi	r19, 0x01	; 1
+ 1d6:	a1 f4       	brne	.+40     	; 0x200 <digitalWrite+0x52>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:68
+      cbi(TCCR0A, COM0A1);
+ 1d8:	80 b7       	in	r24, 0x30	; 48
+ 1da:	8f 77       	andi	r24, 0x7F	; 127
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:74
+      //cbi(TCCR0A, COM0A0);
+    } else
+  #endif
+  #if defined(TCCR0A) && defined(COM0B1)
+    if( timer == TIMER0B){
+      cbi(TCCR0A, COM0B1);
+ 1dc:	80 bf       	out	0x30, r24	; 48
+digitalWrite():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:150
+
+  // If the pin that support PWM output, we need to turn it off
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+
+  out = portOutputRegister(port);
+ 1de:	f0 e0       	ldi	r31, 0x00	; 0
+ 1e0:	ee 0f       	add	r30, r30
+ 1e2:	ff 1f       	adc	r31, r31
+ 1e4:	e2 5d       	subi	r30, 0xD2	; 210
+ 1e6:	ff 4f       	sbci	r31, 0xFF	; 255
+ 1e8:	a5 91       	lpm	r26, Z+
+ 1ea:	b4 91       	lpm	r27, Z
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:153
+
+  if (val == LOW) {
+    uint8_t oldSREG = SREG;
+ 1ec:	8f b7       	in	r24, 0x3f	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:152
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+
+  out = portOutputRegister(port);
+
+  if (val == LOW) {
+ 1ee:	61 11       	cpse	r22, r1
+ 1f0:	17 c0       	rjmp	.+46     	; 0x220 <digitalWrite+0x72>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:154
+    uint8_t oldSREG = SREG;
+    cli();
+ 1f2:	f8 94       	cli
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:155
+    *out &= ~bit;
+ 1f4:	ec 91       	ld	r30, X
+ 1f6:	20 95       	com	r18
+ 1f8:	2e 23       	and	r18, r30
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:160
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+    cli();
+    *out |= bit;
+ 1fa:	2c 93       	st	X, r18
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:161
+    SREG = oldSREG;
+ 1fc:	8f bf       	out	0x3f, r24	; 63
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:163
+  }
+}
+ 1fe:	08 95       	ret
+turnOffPWM():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:73
+      cbi(TCCR0A, COM0A1);
+      //cbi(TCCR0A, COM0A0);
+    } else
+  #endif
+  #if defined(TCCR0A) && defined(COM0B1)
+    if( timer == TIMER0B){
+ 200:	32 30       	cpi	r19, 0x02	; 2
+ 202:	19 f4       	brne	.+6      	; 0x20a <digitalWrite+0x5c>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:74
+      cbi(TCCR0A, COM0B1);
+ 204:	80 b7       	in	r24, 0x30	; 48
+ 206:	8f 7d       	andi	r24, 0xDF	; 223
+ 208:	e9 cf       	rjmp	.-46     	; 0x1dc <digitalWrite+0x2e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:118
+        GTCCR &= ~(1<<COM1B1);
+        //cbi(GTCCR, COM1B1);
+      } else
+    #endif
+    #if defined(TCCR1A) && defined(COM1A1) // civilized parts
+      if( timer == TIMER1A){
+ 20a:	33 30       	cpi	r19, 0x03	; 3
+ 20c:	21 f4       	brne	.+8      	; 0x216 <digitalWrite+0x68>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:119
+        TCCR1A &= ~(1<<COM1A1);
+ 20e:	8f b5       	in	r24, 0x2f	; 47
+ 210:	8f 77       	andi	r24, 0x7F	; 127
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:126
+      } else
+    #endif
+
+    #if defined(TCCR1A) && defined(COM1B1) // civilized parts
+      if( timer == TIMER1B){
+        TCCR1A &= ~(1<<COM1B1);
+ 212:	8f bd       	out	0x2f, r24	; 47
+ 214:	e4 cf       	rjmp	.-56     	; 0x1de <digitalWrite+0x30>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:125
+        //cbi(TCCR1A, COM1A0);
+      } else
+    #endif
+
+    #if defined(TCCR1A) && defined(COM1B1) // civilized parts
+      if( timer == TIMER1B){
+ 216:	34 30       	cpi	r19, 0x04	; 4
+ 218:	11 f7       	brne	.-60     	; 0x1de <digitalWrite+0x30>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:126
+        TCCR1A &= ~(1<<COM1B1);
+ 21a:	8f b5       	in	r24, 0x2f	; 47
+ 21c:	8f 7d       	andi	r24, 0xDF	; 223
+ 21e:	f9 cf       	rjmp	.-14     	; 0x212 <digitalWrite+0x64>
+digitalWrite():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:159
+    cli();
+    *out &= ~bit;
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+    cli();
+ 220:	f8 94       	cli
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring_digital.c:160
+    *out |= bit;
+ 222:	ec 91       	ld	r30, X
+ 224:	2e 2b       	or	r18, r30
+ 226:	e9 cf       	rjmp	.-46     	; 0x1fa <digitalWrite+0x4c>
+
+00000228 <Print::print(char const*) [clone .constprop.6]>:
+write():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.h:81
+
+    int getWriteError() { return write_error; }
+    void clearWriteError() { setWriteError(0); }
+
+    virtual size_t write(uint8_t) = 0;
+    size_t write(const char *str) { return write((const uint8_t *)str, strlen(str)); }
+ 228:	fc 01       	movw	r30, r24
+ 22a:	01 90       	ld	r0, Z+
+ 22c:	00 20       	and	r0, r0
+ 22e:	e9 f7       	brne	.-6      	; 0x22a <Print::print(char const*) [clone .constprop.6]+0x2>
+ 230:	31 97       	sbiw	r30, 0x01	; 1
+ 232:	af 01       	movw	r20, r30
+ 234:	48 1b       	sub	r20, r24
+ 236:	59 0b       	sbc	r21, r25
+ 238:	bc 01       	movw	r22, r24
+ 23a:	8c ec       	ldi	r24, 0xCC	; 204
+ 23c:	90 e0       	ldi	r25, 0x00	; 0
+ 23e:	30 cf       	rjmp	.-416    	; 0xa0 <Print::write(unsigned char const*, unsigned int)>
+
+00000240 <LiquidCrystal::pulseEnable()>:
+pulseEnable():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:303
+    write4bits(value>>4);
+    write4bits(value);
+  }
+}
+
+void LiquidCrystal::pulseEnable(void) {
+ 240:	cf 93       	push	r28
+ 242:	df 93       	push	r29
+ 244:	ec 01       	movw	r28, r24
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:304
+  digitalWrite(_enable_pin, LOW);
+ 246:	60 e0       	ldi	r22, 0x00	; 0
+ 248:	8e 81       	ldd	r24, Y+6	; 0x06
+ 24a:	b1 df       	rcall	.-158    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:306
+  delayMicroseconds(1);    
+  digitalWrite(_enable_pin, HIGH);
+ 24c:	61 e0       	ldi	r22, 0x01	; 1
+ 24e:	8e 81       	ldd	r24, Y+6	; 0x06
+ 250:	ae df       	rcall	.-164    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:308
+  delayMicroseconds(1);    // enable pulse must be >450ns
+  digitalWrite(_enable_pin, LOW);
+ 252:	60 e0       	ldi	r22, 0x00	; 0
+ 254:	8e 81       	ldd	r24, Y+6	; 0x06
+ 256:	ab df       	rcall	.-170    	; 0x1ae <digitalWrite>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+    // us is at least 4, divided by 4 gives us 1 (no zero delay bug)
+    us >>= 2; // us div 4, = 4 cycles
+  #endif
+
+  // busy wait
+  __asm__ __volatile__ (
+ 258:	84 ec       	ldi	r24, 0xC4	; 196
+ 25a:	90 e0       	ldi	r25, 0x00	; 0
+ 25c:	01 97       	sbiw	r24, 0x01	; 1
+ 25e:	f1 f7       	brne	.-4      	; 0x25c <LiquidCrystal::pulseEnable()+0x1c>
+pulseEnable():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:310
+  delayMicroseconds(100);   // commands need > 37us to settle
+}
+ 260:	df 91       	pop	r29
+ 262:	cf 91       	pop	r28
+ 264:	08 95       	ret
+
+00000266 <LiquidCrystal::write4bits(unsigned char)>:
+write4bits():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:312
+
+void LiquidCrystal::write4bits(uint8_t value) {
+ 266:	cf 92       	push	r12
+ 268:	df 92       	push	r13
+ 26a:	ef 92       	push	r14
+ 26c:	ff 92       	push	r15
+ 26e:	0f 93       	push	r16
+ 270:	1f 93       	push	r17
+ 272:	cf 93       	push	r28
+ 274:	df 93       	push	r29
+ 276:	6c 01       	movw	r12, r24
+ 278:	7c 01       	movw	r14, r24
+ 27a:	87 e0       	ldi	r24, 0x07	; 7
+ 27c:	e8 0e       	add	r14, r24
+ 27e:	f1 1c       	adc	r15, r1
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:313
+  for (int i = 0; i < 4; i++) {
+ 280:	d0 e0       	ldi	r29, 0x00	; 0
+ 282:	c0 e0       	ldi	r28, 0x00	; 0
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:314
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+ 284:	06 2f       	mov	r16, r22
+ 286:	10 e0       	ldi	r17, 0x00	; 0
+ 288:	b8 01       	movw	r22, r16
+ 28a:	0c 2e       	mov	r0, r28
+ 28c:	02 c0       	rjmp	.+4      	; 0x292 <LiquidCrystal::write4bits(unsigned char)+0x2c>
+ 28e:	75 95       	asr	r23
+ 290:	67 95       	ror	r22
+ 292:	0a 94       	dec	r0
+ 294:	e2 f7       	brpl	.-8      	; 0x28e <LiquidCrystal::write4bits(unsigned char)+0x28>
+ 296:	61 70       	andi	r22, 0x01	; 1
+ 298:	f7 01       	movw	r30, r14
+ 29a:	81 91       	ld	r24, Z+
+ 29c:	7f 01       	movw	r14, r30
+ 29e:	87 df       	rcall	.-242    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:313
+  digitalWrite(_enable_pin, LOW);
+  delayMicroseconds(100);   // commands need > 37us to settle
+}
+
+void LiquidCrystal::write4bits(uint8_t value) {
+  for (int i = 0; i < 4; i++) {
+ 2a0:	21 96       	adiw	r28, 0x01	; 1
+ 2a2:	c4 30       	cpi	r28, 0x04	; 4
+ 2a4:	d1 05       	cpc	r29, r1
+ 2a6:	81 f7       	brne	.-32     	; 0x288 <LiquidCrystal::write4bits(unsigned char)+0x22>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:317
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+  }
+
+  pulseEnable();
+ 2a8:	c6 01       	movw	r24, r12
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:318
+}
+ 2aa:	df 91       	pop	r29
+ 2ac:	cf 91       	pop	r28
+ 2ae:	1f 91       	pop	r17
+ 2b0:	0f 91       	pop	r16
+ 2b2:	ff 90       	pop	r15
+ 2b4:	ef 90       	pop	r14
+ 2b6:	df 90       	pop	r13
+ 2b8:	cf 90       	pop	r12
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:317
+void LiquidCrystal::write4bits(uint8_t value) {
+  for (int i = 0; i < 4; i++) {
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+  }
+
+  pulseEnable();
+ 2ba:	c2 cf       	rjmp	.-124    	; 0x240 <LiquidCrystal::pulseEnable()>
+
+000002bc <LiquidCrystal::send(unsigned char, unsigned char)>:
+send():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:287
+}
+
+/************ low level data pushing commands **********/
+
+// write either command or data, with automatic 4/8-bit selection
+void LiquidCrystal::send(uint8_t value, uint8_t mode) {
+ 2bc:	cf 92       	push	r12
+ 2be:	df 92       	push	r13
+ 2c0:	ef 92       	push	r14
+ 2c2:	ff 92       	push	r15
+ 2c4:	0f 93       	push	r16
+ 2c6:	1f 93       	push	r17
+ 2c8:	cf 93       	push	r28
+ 2ca:	df 93       	push	r29
+ 2cc:	ec 01       	movw	r28, r24
+ 2ce:	f6 2e       	mov	r15, r22
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:288
+  digitalWrite(_rs_pin, mode);
+ 2d0:	64 2f       	mov	r22, r20
+ 2d2:	8c 81       	ldd	r24, Y+4	; 0x04
+ 2d4:	6c df       	rcall	.-296    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:291
+
+  // if there is a RW pin indicated, set it low to Write
+  if (_rw_pin != 255) { 
+ 2d6:	8d 81       	ldd	r24, Y+5	; 0x05
+ 2d8:	8f 3f       	cpi	r24, 0xFF	; 255
+ 2da:	11 f0       	breq	.+4      	; 0x2e0 <LiquidCrystal::send(unsigned char, unsigned char)+0x24>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:292
+    digitalWrite(_rw_pin, LOW);
+ 2dc:	60 e0       	ldi	r22, 0x00	; 0
+ 2de:	67 df       	rcall	.-306    	; 0x1ae <digitalWrite>
+ 2e0:	0f 2d       	mov	r16, r15
+ 2e2:	10 e0       	ldi	r17, 0x00	; 0
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:295
+  }
+  
+  if (_displayfunction & LCD_8BITMODE) {
+ 2e4:	8f 85       	ldd	r24, Y+15	; 0x0f
+ 2e6:	84 ff       	sbrs	r24, 4
+ 2e8:	23 c0       	rjmp	.+70     	; 0x330 <LiquidCrystal::send(unsigned char, unsigned char)+0x74>
+ 2ea:	6e 01       	movw	r12, r28
+ 2ec:	87 e0       	ldi	r24, 0x07	; 7
+ 2ee:	c8 0e       	add	r12, r24
+ 2f0:	d1 1c       	adc	r13, r1
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:321
+
+  pulseEnable();
+}
+
+void LiquidCrystal::write8bits(uint8_t value) {
+  for (int i = 0; i < 8; i++) {
+ 2f2:	f1 2c       	mov	r15, r1
+ 2f4:	e1 2c       	mov	r14, r1
+write8bits():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:322
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+ 2f6:	b8 01       	movw	r22, r16
+ 2f8:	0e 2c       	mov	r0, r14
+ 2fa:	02 c0       	rjmp	.+4      	; 0x300 <LiquidCrystal::send(unsigned char, unsigned char)+0x44>
+ 2fc:	75 95       	asr	r23
+ 2fe:	67 95       	ror	r22
+ 300:	0a 94       	dec	r0
+ 302:	e2 f7       	brpl	.-8      	; 0x2fc <LiquidCrystal::send(unsigned char, unsigned char)+0x40>
+ 304:	61 70       	andi	r22, 0x01	; 1
+ 306:	f6 01       	movw	r30, r12
+ 308:	81 91       	ld	r24, Z+
+ 30a:	6f 01       	movw	r12, r30
+ 30c:	50 df       	rcall	.-352    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:321
+
+  pulseEnable();
+}
+
+void LiquidCrystal::write8bits(uint8_t value) {
+  for (int i = 0; i < 8; i++) {
+ 30e:	ff ef       	ldi	r31, 0xFF	; 255
+ 310:	ef 1a       	sub	r14, r31
+ 312:	ff 0a       	sbc	r15, r31
+ 314:	88 e0       	ldi	r24, 0x08	; 8
+ 316:	e8 16       	cp	r14, r24
+ 318:	f1 04       	cpc	r15, r1
+ 31a:	69 f7       	brne	.-38     	; 0x2f6 <LiquidCrystal::send(unsigned char, unsigned char)+0x3a>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:325
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+  }
+  
+  pulseEnable();
+ 31c:	ce 01       	movw	r24, r28
+send():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:301
+    write8bits(value); 
+  } else {
+    write4bits(value>>4);
+    write4bits(value);
+  }
+}
+ 31e:	df 91       	pop	r29
+ 320:	cf 91       	pop	r28
+ 322:	1f 91       	pop	r17
+ 324:	0f 91       	pop	r16
+ 326:	ff 90       	pop	r15
+ 328:	ef 90       	pop	r14
+ 32a:	df 90       	pop	r13
+ 32c:	cf 90       	pop	r12
+write8bits():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:325
+void LiquidCrystal::write8bits(uint8_t value) {
+  for (int i = 0; i < 8; i++) {
+    digitalWrite(_data_pins[i], (value >> i) & 0x01);
+  }
+  
+  pulseEnable();
+ 32e:	88 cf       	rjmp	.-240    	; 0x240 <LiquidCrystal::pulseEnable()>
+send():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:298
+  }
+  
+  if (_displayfunction & LCD_8BITMODE) {
+    write8bits(value); 
+  } else {
+    write4bits(value>>4);
+ 330:	b8 01       	movw	r22, r16
+ 332:	84 e0       	ldi	r24, 0x04	; 4
+ 334:	75 95       	asr	r23
+ 336:	67 95       	ror	r22
+ 338:	8a 95       	dec	r24
+ 33a:	e1 f7       	brne	.-8      	; 0x334 <LiquidCrystal::send(unsigned char, unsigned char)+0x78>
+ 33c:	ce 01       	movw	r24, r28
+ 33e:	93 df       	rcall	.-218    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:299
+    write4bits(value);
+ 340:	6f 2d       	mov	r22, r15
+ 342:	ce 01       	movw	r24, r28
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:301
+  }
+}
+ 344:	df 91       	pop	r29
+ 346:	cf 91       	pop	r28
+ 348:	1f 91       	pop	r17
+ 34a:	0f 91       	pop	r16
+ 34c:	ff 90       	pop	r15
+ 34e:	ef 90       	pop	r14
+ 350:	df 90       	pop	r13
+ 352:	cf 90       	pop	r12
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:299
+  
+  if (_displayfunction & LCD_8BITMODE) {
+    write8bits(value); 
+  } else {
+    write4bits(value>>4);
+    write4bits(value);
+ 354:	88 cf       	rjmp	.-240    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+
+00000356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>:
+command():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:276
+}
+
+/*********** mid level commands, for sending data/cmds */
+
+inline void LiquidCrystal::command(uint8_t value) {
+  send(value, LOW);
+ 356:	40 e0       	ldi	r20, 0x00	; 0
+ 358:	68 2f       	mov	r22, r24
+ 35a:	8c ec       	ldi	r24, 0xCC	; 204
+ 35c:	90 e0       	ldi	r25, 0x00	; 0
+ 35e:	ae cf       	rjmp	.-164    	; 0x2bc <LiquidCrystal::send(unsigned char, unsigned char)>
+
+00000360 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]>:
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:78
+    _displayfunction = LCD_8BITMODE | LCD_1LINE | LCD_5x8DOTS;
+  
+  begin(16, 1);  
+}
+
+void LiquidCrystal::begin(uint8_t cols, uint8_t lines, uint8_t dotsize) {
+ 360:	cf 93       	push	r28
+ 362:	df 93       	push	r29
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:79
+  if (lines > 1) {
+ 364:	82 30       	cpi	r24, 0x02	; 2
+ 366:	29 f4       	brne	.+10     	; 0x372 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x12>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:80
+    _displayfunction |= LCD_2LINE;
+ 368:	90 91 db 00 	lds	r25, 0x00DB	; 0x8000db <lcd+0xf>
+ 36c:	98 60       	ori	r25, 0x08	; 8
+ 36e:	90 93 db 00 	sts	0x00DB, r25	; 0x8000db <lcd+0xf>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:82
+  }
+  _numlines = lines;
+ 372:	80 93 df 00 	sts	0x00DF, r24	; 0x8000df <lcd+0x13>
+setRowOffsets():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:169
+
+}
+
+void LiquidCrystal::setRowOffsets(int row0, int row1, int row2, int row3)
+{
+  _row_offsets[0] = row0;
+ 376:	10 92 e0 00 	sts	0x00E0, r1	; 0x8000e0 <lcd+0x14>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:170
+  _row_offsets[1] = row1;
+ 37a:	80 e4       	ldi	r24, 0x40	; 64
+ 37c:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <lcd+0x15>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:171
+  _row_offsets[2] = row2;
+ 380:	80 e1       	ldi	r24, 0x10	; 16
+ 382:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <lcd+0x16>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:172
+  _row_offsets[3] = row3;
+ 386:	80 e5       	ldi	r24, 0x50	; 80
+ 388:	80 93 e3 00 	sts	0x00E3, r24	; 0x8000e3 <lcd+0x17>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:91
+  // for some 1 line displays you can select a 10 pixel high font
+  if ((dotsize != LCD_5x8DOTS) && (lines == 1)) {
+    _displayfunction |= LCD_5x10DOTS;
+  }
+
+  pinMode(_rs_pin, OUTPUT);
+ 38c:	80 91 d0 00 	lds	r24, 0x00D0	; 0x8000d0 <lcd+0x4>
+ 390:	ed de       	rcall	.-550    	; 0x16c <pinMode.constprop.13>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:93
+  // we can save 1 pin by not using RW. Indicate by passing 255 instead of pin#
+  if (_rw_pin != 255) { 
+ 392:	80 91 d1 00 	lds	r24, 0x00D1	; 0x8000d1 <lcd+0x5>
+ 396:	8f 3f       	cpi	r24, 0xFF	; 255
+ 398:	09 f0       	breq	.+2      	; 0x39c <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x3c>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:94
+    pinMode(_rw_pin, OUTPUT);
+ 39a:	e8 de       	rcall	.-560    	; 0x16c <pinMode.constprop.13>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:96
+  }
+  pinMode(_enable_pin, OUTPUT);
+ 39c:	80 91 d2 00 	lds	r24, 0x00D2	; 0x8000d2 <lcd+0x6>
+ 3a0:	e5 de       	rcall	.-566    	; 0x16c <pinMode.constprop.13>
+ 3a2:	cc ec       	ldi	r28, 0xCC	; 204
+ 3a4:	d0 e0       	ldi	r29, 0x00	; 0
+ 3a6:	9e 01       	movw	r18, r28
+ 3a8:	2c 5c       	subi	r18, 0xCC	; 204
+ 3aa:	30 40       	sbci	r19, 0x00	; 0
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:99
+  
+  // Do these once, instead of every time a character is drawn for speed reasons.
+  for (int i=0; i<((_displayfunction & LCD_8BITMODE) ? 8 : 4); ++i)
+ 3ac:	80 91 db 00 	lds	r24, 0x00DB	; 0x8000db <lcd+0xf>
+ 3b0:	84 fd       	sbrc	r24, 4
+ 3b2:	09 c0       	rjmp	.+18     	; 0x3c6 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x66>
+ 3b4:	84 e0       	ldi	r24, 0x04	; 4
+ 3b6:	90 e0       	ldi	r25, 0x00	; 0
+ 3b8:	21 96       	adiw	r28, 0x01	; 1
+ 3ba:	28 17       	cp	r18, r24
+ 3bc:	39 07       	cpc	r19, r25
+ 3be:	34 f4       	brge	.+12     	; 0x3cc <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x6c>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:101
+  {
+    pinMode(_data_pins[i], OUTPUT);
+ 3c0:	8e 81       	ldd	r24, Y+6	; 0x06
+ 3c2:	d4 de       	rcall	.-600    	; 0x16c <pinMode.constprop.13>
+ 3c4:	f0 cf       	rjmp	.-32     	; 0x3a6 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x46>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:99
+    pinMode(_rw_pin, OUTPUT);
+  }
+  pinMode(_enable_pin, OUTPUT);
+  
+  // Do these once, instead of every time a character is drawn for speed reasons.
+  for (int i=0; i<((_displayfunction & LCD_8BITMODE) ? 8 : 4); ++i)
+ 3c6:	88 e0       	ldi	r24, 0x08	; 8
+ 3c8:	90 e0       	ldi	r25, 0x00	; 0
+ 3ca:	f6 cf       	rjmp	.-20     	; 0x3b8 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x58>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 3cc:	8c e9       	ldi	r24, 0x9C	; 156
+ 3ce:	96 e8       	ldi	r25, 0x86	; 134
+ 3d0:	01 97       	sbiw	r24, 0x01	; 1
+ 3d2:	f1 f7       	brne	.-4      	; 0x3d0 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x70>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:109
+  // SEE PAGE 45/46 FOR INITIALIZATION SPECIFICATION!
+  // according to datasheet, we need at least 40ms after power rises above 2.7V
+  // before sending commands. Arduino can turn on way before 4.5V so we'll wait 50
+  delayMicroseconds(50000); 
+  // Now we pull both RS and R/W low to begin commands
+  digitalWrite(_rs_pin, LOW);
+ 3d4:	60 e0       	ldi	r22, 0x00	; 0
+ 3d6:	80 91 d0 00 	lds	r24, 0x00D0	; 0x8000d0 <lcd+0x4>
+ 3da:	e9 de       	rcall	.-558    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:110
+  digitalWrite(_enable_pin, LOW);
+ 3dc:	60 e0       	ldi	r22, 0x00	; 0
+ 3de:	80 91 d2 00 	lds	r24, 0x00D2	; 0x8000d2 <lcd+0x6>
+ 3e2:	e5 de       	rcall	.-566    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:111
+  if (_rw_pin != 255) { 
+ 3e4:	80 91 d1 00 	lds	r24, 0x00D1	; 0x8000d1 <lcd+0x5>
+ 3e8:	8f 3f       	cpi	r24, 0xFF	; 255
+ 3ea:	11 f0       	breq	.+4      	; 0x3f0 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]+0x90>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:112
+    digitalWrite(_rw_pin, LOW);
+ 3ec:	60 e0       	ldi	r22, 0x00	; 0
+ 3ee:	df de       	rcall	.-578    	; 0x1ae <digitalWrite>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:116
+  }
+  
+  //put the LCD into 4 bit or 8 bit mode
+  if (! (_displayfunction & LCD_8BITMODE)) {
+ 3f0:	80 91 db 00 	lds	r24, 0x00DB	; 0x8000db <lcd+0xf>
+ 3f4:	84 fd       	sbrc	r24, 4
+ 3f6:	31 c0       	rjmp	.+98     	; 0x45a <__LOCK_REGION_LENGTH__+0x5a>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:121
+    // this is according to the hitachi HD44780 datasheet
+    // figure 24, pg 46
+
+    // we start in 8bit mode, try to set 4 bit mode
+    write4bits(0x03);
+ 3f8:	63 e0       	ldi	r22, 0x03	; 3
+ 3fa:	8c ec       	ldi	r24, 0xCC	; 204
+ 3fc:	90 e0       	ldi	r25, 0x00	; 0
+ 3fe:	33 df       	rcall	.-410    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 400:	c4 e2       	ldi	r28, 0x24	; 36
+ 402:	d3 e2       	ldi	r29, 0x23	; 35
+ 404:	ce 01       	movw	r24, r28
+ 406:	01 97       	sbiw	r24, 0x01	; 1
+ 408:	f1 f7       	brne	.-4      	; 0x406 <__LOCK_REGION_LENGTH__+0x6>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:125
+    delayMicroseconds(4500); // wait min 4.1ms
+
+    // second try
+    write4bits(0x03);
+ 40a:	63 e0       	ldi	r22, 0x03	; 3
+ 40c:	8c ec       	ldi	r24, 0xCC	; 204
+ 40e:	90 e0       	ldi	r25, 0x00	; 0
+ 410:	2a df       	rcall	.-428    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 412:	21 97       	sbiw	r28, 0x01	; 1
+ 414:	f1 f7       	brne	.-4      	; 0x412 <__LOCK_REGION_LENGTH__+0x12>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:129
+    delayMicroseconds(4500); // wait min 4.1ms
+    
+    // third go!
+    write4bits(0x03); 
+ 416:	63 e0       	ldi	r22, 0x03	; 3
+ 418:	8c ec       	ldi	r24, 0xCC	; 204
+ 41a:	90 e0       	ldi	r25, 0x00	; 0
+ 41c:	24 df       	rcall	.-440    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 41e:	88 e2       	ldi	r24, 0x28	; 40
+ 420:	91 e0       	ldi	r25, 0x01	; 1
+ 422:	01 97       	sbiw	r24, 0x01	; 1
+ 424:	f1 f7       	brne	.-4      	; 0x422 <__LOCK_REGION_LENGTH__+0x22>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:133
+    delayMicroseconds(150);
+
+    // finally, set to 4-bit interface
+    write4bits(0x02); 
+ 426:	62 e0       	ldi	r22, 0x02	; 2
+ 428:	8c ec       	ldi	r24, 0xCC	; 204
+ 42a:	90 e0       	ldi	r25, 0x00	; 0
+ 42c:	1c df       	rcall	.-456    	; 0x266 <LiquidCrystal::write4bits(unsigned char)>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:151
+    // third go
+    command(LCD_FUNCTIONSET | _displayfunction);
+  }
+
+  // finally, set # lines, font size, etc.
+  command(LCD_FUNCTIONSET | _displayfunction);  
+ 42e:	80 91 db 00 	lds	r24, 0x00DB	; 0x8000db <lcd+0xf>
+ 432:	80 62       	ori	r24, 0x20	; 32
+ 434:	90 df       	rcall	.-224    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:154
+
+  // turn the display on with no cursor or blinking default
+  _displaycontrol = LCD_DISPLAYON | LCD_CURSOROFF | LCD_BLINKOFF;  
+ 436:	84 e0       	ldi	r24, 0x04	; 4
+ 438:	80 93 dc 00 	sts	0x00DC, r24	; 0x8000dc <lcd+0x10>
+display():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:208
+  _displaycontrol &= ~LCD_DISPLAYON;
+  command(LCD_DISPLAYCONTROL | _displaycontrol);
+}
+void LiquidCrystal::display() {
+  _displaycontrol |= LCD_DISPLAYON;
+  command(LCD_DISPLAYCONTROL | _displaycontrol);
+ 43c:	8c e0       	ldi	r24, 0x0C	; 12
+ 43e:	8b df       	rcall	.-234    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+clear():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:178
+}
+
+/********** high level commands, for the user! */
+void LiquidCrystal::clear()
+{
+  command(LCD_CLEARDISPLAY);  // clear display, set cursor position to zero
+ 440:	81 e0       	ldi	r24, 0x01	; 1
+ 442:	89 df       	rcall	.-238    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 444:	8c e9       	ldi	r24, 0x9C	; 156
+ 446:	9f e0       	ldi	r25, 0x0F	; 15
+ 448:	01 97       	sbiw	r24, 0x01	; 1
+ 44a:	f1 f7       	brne	.-4      	; 0x448 <__LOCK_REGION_LENGTH__+0x48>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:161
+
+  // clear it off
+  clear();
+
+  // Initialize to default text direction (for romance languages)
+  _displaymode = LCD_ENTRYLEFT | LCD_ENTRYSHIFTDECREMENT;
+ 44c:	82 e0       	ldi	r24, 0x02	; 2
+ 44e:	80 93 dd 00 	sts	0x00DD, r24	; 0x8000dd <lcd+0x11>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:163
+  // set the entry mode
+  command(LCD_ENTRYMODESET | _displaymode);
+ 452:	86 e0       	ldi	r24, 0x06	; 6
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:165
+
+}
+ 454:	df 91       	pop	r29
+ 456:	cf 91       	pop	r28
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:163
+  clear();
+
+  // Initialize to default text direction (for romance languages)
+  _displaymode = LCD_ENTRYLEFT | LCD_ENTRYSHIFTDECREMENT;
+  // set the entry mode
+  command(LCD_ENTRYMODESET | _displaymode);
+ 458:	7e cf       	rjmp	.-260    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:139
+  } else {
+    // this is according to the hitachi HD44780 datasheet
+    // page 45 figure 23
+
+    // Send function set command sequence
+    command(LCD_FUNCTIONSET | _displayfunction);
+ 45a:	80 62       	ori	r24, 0x20	; 32
+ 45c:	7c df       	rcall	.-264    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 45e:	84 e2       	ldi	r24, 0x24	; 36
+ 460:	93 e2       	ldi	r25, 0x23	; 35
+ 462:	01 97       	sbiw	r24, 0x01	; 1
+ 464:	f1 f7       	brne	.-4      	; 0x462 <__LOCK_REGION_LENGTH__+0x62>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:143
+    delayMicroseconds(4500);  // wait more than 4.1ms
+
+    // second try
+    command(LCD_FUNCTIONSET | _displayfunction);
+ 466:	80 91 db 00 	lds	r24, 0x00DB	; 0x8000db <lcd+0xf>
+ 46a:	80 62       	ori	r24, 0x20	; 32
+ 46c:	74 df       	rcall	.-280    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 46e:	88 e2       	ldi	r24, 0x28	; 40
+ 470:	91 e0       	ldi	r25, 0x01	; 1
+ 472:	01 97       	sbiw	r24, 0x01	; 1
+ 474:	f1 f7       	brne	.-4      	; 0x472 <__LOCK_REGION_LENGTH__+0x72>
+begin():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:147
+    delayMicroseconds(150);
+
+    // third go
+    command(LCD_FUNCTIONSET | _displayfunction);
+ 476:	80 91 db 00 	lds	r24, 0x00DB	; 0x8000db <lcd+0xf>
+ 47a:	80 62       	ori	r24, 0x20	; 32
+ 47c:	6c df       	rcall	.-296    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+ 47e:	d7 cf       	rjmp	.-82     	; 0x42e <__LOCK_REGION_LENGTH__+0x2e>
+
+00000480 <LiquidCrystal::write(unsigned char)>:
+write():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:280
+inline void LiquidCrystal::command(uint8_t value) {
+  send(value, LOW);
+}
+
+inline size_t LiquidCrystal::write(uint8_t value) {
+  send(value, HIGH);
+ 480:	41 e0       	ldi	r20, 0x01	; 1
+ 482:	1c df       	rcall	.-456    	; 0x2bc <LiquidCrystal::send(unsigned char, unsigned char)>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:282
+  return 1; // assume sucess
+}
+ 484:	81 e0       	ldi	r24, 0x01	; 1
+ 486:	90 e0       	ldi	r25, 0x00	; 0
+ 488:	08 95       	ret
+
+0000048a <__vector_11>:
+__vector_11():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:308
+      #error "cannot find Millis() timer overflow vector"
+    #endif
+  #else
+    #error "Millis() timer not defined!"
+  #endif
+  {
+ 48a:	1f 92       	push	r1
+ 48c:	0f 92       	push	r0
+ 48e:	0f b6       	in	r0, 0x3f	; 63
+ 490:	0f 92       	push	r0
+ 492:	11 24       	eor	r1, r1
+ 494:	2f 93       	push	r18
+ 496:	3f 93       	push	r19
+ 498:	8f 93       	push	r24
+ 49a:	9f 93       	push	r25
+ 49c:	af 93       	push	r26
+ 49e:	bf 93       	push	r27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:311
+    // copy these to local variables so they can be stored in registers
+    // (volatile variables must be read from memory on every access)
+    unsigned long m = millis_timer_millis;
+ 4a0:	80 91 c2 00 	lds	r24, 0x00C2	; 0x8000c2 <millis_timer_millis>
+ 4a4:	90 91 c3 00 	lds	r25, 0x00C3	; 0x8000c3 <millis_timer_millis+0x1>
+ 4a8:	a0 91 c4 00 	lds	r26, 0x00C4	; 0x8000c4 <millis_timer_millis+0x2>
+ 4ac:	b0 91 c5 00 	lds	r27, 0x00C5	; 0x8000c5 <millis_timer_millis+0x3>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:312
+    unsigned char f = millis_timer_fract;
+ 4b0:	30 91 c1 00 	lds	r19, 0x00C1	; 0x8000c1 <millis_timer_fract>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:319
+    static unsigned char correct_exact = 0;     // rollover intended
+    if (++correct_exact < CORRECT_EXACT_MANY) {
+      ++f;
+    }
+#endif
+    f += FRACT_INC;
+ 4b4:	26 e0       	ldi	r18, 0x06	; 6
+ 4b6:	23 0f       	add	r18, r19
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:321
+
+    if (f >= FRACT_MAX)
+ 4b8:	2d 37       	cpi	r18, 0x7D	; 125
+ 4ba:	68 f1       	brcs	.+90     	; 0x516 <__vector_11+0x8c>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:323
+    {
+      f -= FRACT_MAX;
+ 4bc:	29 e8       	ldi	r18, 0x89	; 137
+ 4be:	23 0f       	add	r18, r19
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:324
+      m += MILLIS_INC + 1;
+ 4c0:	03 96       	adiw	r24, 0x03	; 3
+ 4c2:	a1 1d       	adc	r26, r1
+ 4c4:	b1 1d       	adc	r27, r1
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:331
+    else
+    {
+      m += MILLIS_INC;
+    }
+
+    millis_timer_fract = f;
+ 4c6:	20 93 c1 00 	sts	0x00C1, r18	; 0x8000c1 <millis_timer_fract>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:332
+    millis_timer_millis = m;
+ 4ca:	80 93 c2 00 	sts	0x00C2, r24	; 0x8000c2 <millis_timer_millis>
+ 4ce:	90 93 c3 00 	sts	0x00C3, r25	; 0x8000c3 <millis_timer_millis+0x1>
+ 4d2:	a0 93 c4 00 	sts	0x00C4, r26	; 0x8000c4 <millis_timer_millis+0x2>
+ 4d6:	b0 93 c5 00 	sts	0x00C5, r27	; 0x8000c5 <millis_timer_millis+0x3>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:334
+#ifndef CORRECT_EXACT_MICROS
+    millis_timer_overflow_count++;
+ 4da:	80 91 c6 00 	lds	r24, 0x00C6	; 0x8000c6 <millis_timer_overflow_count>
+ 4de:	90 91 c7 00 	lds	r25, 0x00C7	; 0x8000c7 <millis_timer_overflow_count+0x1>
+ 4e2:	a0 91 c8 00 	lds	r26, 0x00C8	; 0x8000c8 <millis_timer_overflow_count+0x2>
+ 4e6:	b0 91 c9 00 	lds	r27, 0x00C9	; 0x8000c9 <millis_timer_overflow_count+0x3>
+ 4ea:	01 96       	adiw	r24, 0x01	; 1
+ 4ec:	a1 1d       	adc	r26, r1
+ 4ee:	b1 1d       	adc	r27, r1
+ 4f0:	80 93 c6 00 	sts	0x00C6, r24	; 0x8000c6 <millis_timer_overflow_count>
+ 4f4:	90 93 c7 00 	sts	0x00C7, r25	; 0x8000c7 <millis_timer_overflow_count+0x1>
+ 4f8:	a0 93 c8 00 	sts	0x00C8, r26	; 0x8000c8 <millis_timer_overflow_count+0x2>
+ 4fc:	b0 93 c9 00 	sts	0x00C9, r27	; 0x8000c9 <millis_timer_overflow_count+0x3>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:336
+#endif
+  }
+ 500:	bf 91       	pop	r27
+ 502:	af 91       	pop	r26
+ 504:	9f 91       	pop	r25
+ 506:	8f 91       	pop	r24
+ 508:	3f 91       	pop	r19
+ 50a:	2f 91       	pop	r18
+ 50c:	0f 90       	pop	r0
+ 50e:	0f be       	out	0x3f, r0	; 63
+ 510:	0f 90       	pop	r0
+ 512:	1f 90       	pop	r1
+ 514:	18 95       	reti
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:328
+      f -= FRACT_MAX;
+      m += MILLIS_INC + 1;
+    }
+    else
+    {
+      m += MILLIS_INC;
+ 516:	02 96       	adiw	r24, 0x02	; 2
+ 518:	a1 1d       	adc	r26, r1
+ 51a:	b1 1d       	adc	r27, r1
+ 51c:	d4 cf       	rjmp	.-88     	; 0x4c6 <__vector_11+0x3c>
+
+0000051e <__vector_16>:
+__vector_16():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:207
+/*----------------------------------------------------------
+ Handles all the communication. Is disabled only when waiting
+ for new Start Condition.
+----------------------------------------------------------*/
+ISR(USI_OVERFLOW_VECTOR)
+{
+ 51e:	1f 92       	push	r1
+ 520:	0f 92       	push	r0
+ 522:	0f b6       	in	r0, 0x3f	; 63
+ 524:	0f 92       	push	r0
+ 526:	11 24       	eor	r1, r1
+ 528:	2f 93       	push	r18
+ 52a:	8f 93       	push	r24
+ 52c:	9f 93       	push	r25
+ 52e:	ef 93       	push	r30
+ 530:	ff 93       	push	r31
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:212
+  unsigned char tmpRxHead;
+  unsigned char tmpTxTail; // Temporary variables to store volatiles
+  unsigned char tmpUSIDR;
+
+  switch (USI_TWI_Overflow_State) {
+ 532:	80 91 c0 00 	lds	r24, 0x00C0	; 0x8000c0 <USI_TWI_Overflow_State>
+ 536:	82 30       	cpi	r24, 0x02	; 2
+ 538:	09 f4       	brne	.+2      	; 0x53c <__vector_16+0x1e>
+ 53a:	5e c0       	rjmp	.+188    	; 0x5f8 <__vector_16+0xda>
+ 53c:	78 f4       	brcc	.+30     	; 0x55c <__vector_16+0x3e>
+ 53e:	88 23       	and	r24, r24
+ 540:	49 f1       	breq	.+82     	; 0x594 <__vector_16+0x76>
+ 542:	81 30       	cpi	r24, 0x01	; 1
+ 544:	09 f4       	brne	.+2      	; 0x548 <__vector_16+0x2a>
+ 546:	3e c0       	rjmp	.+124    	; 0x5c4 <__vector_16+0xa6>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:306
+    {
+      SET_USI_TO_SEND_NACK();
+    }
+    break;
+  }
+}
+ 548:	ff 91       	pop	r31
+ 54a:	ef 91       	pop	r30
+ 54c:	9f 91       	pop	r25
+ 54e:	8f 91       	pop	r24
+ 550:	2f 91       	pop	r18
+ 552:	0f 90       	pop	r0
+ 554:	0f be       	out	0x3f, r0	; 63
+ 556:	0f 90       	pop	r0
+ 558:	1f 90       	pop	r1
+ 55a:	18 95       	reti
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:212
+{
+  unsigned char tmpRxHead;
+  unsigned char tmpTxTail; // Temporary variables to store volatiles
+  unsigned char tmpUSIDR;
+
+  switch (USI_TWI_Overflow_State) {
+ 55c:	84 30       	cpi	r24, 0x04	; 4
+ 55e:	09 f4       	brne	.+2      	; 0x562 <__vector_16+0x44>
+ 560:	51 c0       	rjmp	.+162    	; 0x604 <__vector_16+0xe6>
+ 562:	48 f1       	brcs	.+82     	; 0x5b6 <__vector_16+0x98>
+ 564:	85 30       	cpi	r24, 0x05	; 5
+ 566:	81 f7       	brne	.-32     	; 0x548 <__vector_16+0x2a>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:293
+    break;
+
+  // Copy data from USIDR and send ACK. Next USI_SLAVE_REQUEST_DATA
+  case USI_SLAVE_GET_DATA_AND_SEND_ACK:
+    // Put data into Buffer
+    USI_TWI_Overflow_State = USI_SLAVE_REQUEST_DATA;
+ 568:	84 e0       	ldi	r24, 0x04	; 4
+ 56a:	80 93 c0 00 	sts	0x00C0, r24	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:294
+    tmpUSIDR              = USIDR; // Not necessary, but prevents warnings
+ 56e:	9f b1       	in	r25, 0x0f	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:295
+    tmpRxHead = (TWI_RxHead + 1) & TWI_RX_BUFFER_MASK;
+ 570:	80 91 bd 00 	lds	r24, 0x00BD	; 0x8000bd <TWI_RxHead>
+ 574:	8f 5f       	subi	r24, 0xFF	; 255
+ 576:	8f 70       	andi	r24, 0x0F	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:296
+    if (TWI_RxTail != tmpRxHead) {
+ 578:	20 91 bc 00 	lds	r18, 0x00BC	; 0x8000bc <TWI_RxTail>
+ 57c:	28 17       	cp	r18, r24
+ 57e:	09 f4       	brne	.+2      	; 0x582 <__vector_16+0x64>
+ 580:	46 c0       	rjmp	.+140    	; 0x60e <__vector_16+0xf0>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:297
+      TWI_RxHead            = tmpRxHead;
+ 582:	80 93 bd 00 	sts	0x00BD, r24	; 0x8000bd <TWI_RxHead>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:298
+      TWI_RxBuf[TWI_RxHead] = tmpUSIDR;
+ 586:	e0 91 bd 00 	lds	r30, 0x00BD	; 0x8000bd <TWI_RxHead>
+ 58a:	f0 e0       	ldi	r31, 0x00	; 0
+ 58c:	e4 56       	subi	r30, 0x64	; 100
+ 58e:	ff 4f       	sbci	r31, 0xFF	; 255
+ 590:	90 83       	st	Z, r25
+ 592:	0b c0       	rjmp	.+22     	; 0x5aa <__vector_16+0x8c>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:216
+
+  switch (USI_TWI_Overflow_State) {
+  // ---------- Address mode ----------
+  // Check address and send ACK (and next USI_SLAVE_SEND_DATA) if OK, else reset USI.
+  case USI_SLAVE_CHECK_ADDRESS:
+    if ((USIDR == 0) || ((USIDR >> 1) == TWI_slaveAddress)) {
+ 594:	8f b1       	in	r24, 0x0f	; 15
+ 596:	88 23       	and	r24, r24
+ 598:	19 f0       	breq	.+6      	; 0x5a0 <__vector_16+0x82>
+ 59a:	8f b1       	in	r24, 0x0f	; 15
+ 59c:	86 95       	lsr	r24
+ 59e:	71 f4       	brne	.+28     	; 0x5bc <__vector_16+0x9e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:217
+      if (USIDR & 0x01) {
+ 5a0:	78 9b       	sbis	0x0f, 0	; 15
+ 5a2:	07 c0       	rjmp	.+14     	; 0x5b2 <__vector_16+0x94>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:224
+          // reset tx buffer and call callback
+          tmpTxTail = TWI_TxHead;
+          TWI_TxTail = tmpTxTail;
+          USI_TWI_On_Slave_Transmit();
+        }
+        USI_TWI_Overflow_State = USI_SLAVE_SEND_DATA;
+ 5a4:	81 e0       	ldi	r24, 0x01	; 1
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:226
+      } else {
+        USI_TWI_Overflow_State = USI_SLAVE_REQUEST_DATA;
+ 5a6:	80 93 c0 00 	sts	0x00C0, r24	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:228
+      }
+      SET_USI_TO_SEND_ACK();
+ 5aa:	1f b8       	out	0x0f, r1	; 15
+ 5ac:	d6 9a       	sbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:302
+      TWI_RxHead            = tmpRxHead;
+      TWI_RxBuf[TWI_RxHead] = tmpUSIDR;
+      SET_USI_TO_SEND_ACK();
+    } else // If the buffer is full then:
+    {
+      SET_USI_TO_SEND_NACK();
+ 5ae:	8e e7       	ldi	r24, 0x7E	; 126
+ 5b0:	21 c0       	rjmp	.+66     	; 0x5f4 <__vector_16+0xd6>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:226
+          TWI_TxTail = tmpTxTail;
+          USI_TWI_On_Slave_Transmit();
+        }
+        USI_TWI_Overflow_State = USI_SLAVE_SEND_DATA;
+      } else {
+        USI_TWI_Overflow_State = USI_SLAVE_REQUEST_DATA;
+ 5b2:	84 e0       	ldi	r24, 0x04	; 4
+ 5b4:	f8 cf       	rjmp	.-16     	; 0x5a6 <__vector_16+0x88>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:237
+    break;
+
+  // ----- Master write data mode ------
+  // Check reply and goto USI_SLAVE_SEND_DATA if OK, else reset USI.
+  case USI_SLAVE_CHECK_REPLY_FROM_SEND_DATA:
+    if (USIDR) // If NACK, the master does not want more data.
+ 5b6:	8f b1       	in	r24, 0x0f	; 15
+ 5b8:	88 23       	and	r24, r24
+ 5ba:	21 f0       	breq	.+8      	; 0x5c4 <__vector_16+0xa6>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:255
+    if (TWI_TxHead != tmpTxTail) {
+      TWI_TxTail = (TWI_TxTail + 1) & TWI_TX_BUFFER_MASK;
+      USIDR      = TWI_TxBuf[TWI_TxTail];
+    } else // If the buffer is empty then:
+    {
+      SET_USI_TO_TWI_START_CONDITION_MODE();
+ 5bc:	d6 98       	cbi	0x1a, 6	; 26
+ 5be:	88 ea       	ldi	r24, 0xA8	; 168
+ 5c0:	8d b9       	out	0x0d, r24	; 13
+ 5c2:	17 c0       	rjmp	.+46     	; 0x5f2 <__vector_16+0xd4>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:249
+  // Copy data from buffer to USIDR and set USI to shift byte. Next USI_SLAVE_REQUEST_REPLY_FROM_SEND_DATA
+  /* Falls through. */
+  case USI_SLAVE_SEND_DATA:
+
+    // Get data from Buffer
+    tmpTxTail = TWI_TxTail; // Not necessary, but prevents warnings
+ 5c4:	80 91 be 00 	lds	r24, 0x00BE	; 0x8000be <TWI_TxTail>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:250
+    if (TWI_TxHead != tmpTxTail) {
+ 5c8:	90 91 bf 00 	lds	r25, 0x00BF	; 0x8000bf <TWI_TxHead>
+ 5cc:	98 17       	cp	r25, r24
+ 5ce:	b1 f3       	breq	.-20     	; 0x5bc <__vector_16+0x9e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:251
+      TWI_TxTail = (TWI_TxTail + 1) & TWI_TX_BUFFER_MASK;
+ 5d0:	80 91 be 00 	lds	r24, 0x00BE	; 0x8000be <TWI_TxTail>
+ 5d4:	8f 5f       	subi	r24, 0xFF	; 255
+ 5d6:	8f 70       	andi	r24, 0x0F	; 15
+ 5d8:	80 93 be 00 	sts	0x00BE, r24	; 0x8000be <TWI_TxTail>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:252
+      USIDR      = TWI_TxBuf[TWI_TxTail];
+ 5dc:	e0 91 be 00 	lds	r30, 0x00BE	; 0x8000be <TWI_TxTail>
+ 5e0:	f0 e0       	ldi	r31, 0x00	; 0
+ 5e2:	e4 55       	subi	r30, 0x54	; 84
+ 5e4:	ff 4f       	sbci	r31, 0xFF	; 255
+ 5e6:	80 81       	ld	r24, Z
+ 5e8:	8f b9       	out	0x0f, r24	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:258
+    } else // If the buffer is empty then:
+    {
+      SET_USI_TO_TWI_START_CONDITION_MODE();
+      return;
+    }
+    USI_TWI_Overflow_State = USI_SLAVE_REQUEST_REPLY_FROM_SEND_DATA;
+ 5ea:	82 e0       	ldi	r24, 0x02	; 2
+ 5ec:	80 93 c0 00 	sts	0x00C0, r24	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:259
+    SET_USI_TO_SEND_DATA();
+ 5f0:	d6 9a       	sbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:272
+
+  // ----- Master read data mode ------
+  // Set USI to sample data from master. Next USI_SLAVE_GET_DATA_AND_SEND_ACK.
+  case USI_SLAVE_REQUEST_DATA:
+    USI_TWI_Overflow_State = USI_SLAVE_GET_DATA_AND_SEND_ACK;
+    SET_USI_TO_READ_DATA();
+ 5f2:	80 e7       	ldi	r24, 0x70	; 112
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:302
+      TWI_RxHead            = tmpRxHead;
+      TWI_RxBuf[TWI_RxHead] = tmpUSIDR;
+      SET_USI_TO_SEND_ACK();
+    } else // If the buffer is full then:
+    {
+      SET_USI_TO_SEND_NACK();
+ 5f4:	8e b9       	out	0x0e, r24	; 14
+ 5f6:	a8 cf       	rjmp	.-176    	; 0x548 <__vector_16+0x2a>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:264
+    SET_USI_TO_SEND_DATA();
+    break;
+
+  // Set USI to sample reply from master. Next USI_SLAVE_CHECK_REPLY_FROM_SEND_DATA
+  case USI_SLAVE_REQUEST_REPLY_FROM_SEND_DATA:
+    USI_TWI_Overflow_State = USI_SLAVE_CHECK_REPLY_FROM_SEND_DATA;
+ 5f8:	83 e0       	ldi	r24, 0x03	; 3
+ 5fa:	80 93 c0 00 	sts	0x00C0, r24	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:265
+    SET_USI_TO_READ_ACK();
+ 5fe:	d6 98       	cbi	0x1a, 6	; 26
+ 600:	1f b8       	out	0x0f, r1	; 15
+ 602:	d5 cf       	rjmp	.-86     	; 0x5ae <__vector_16+0x90>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:271
+    break;
+
+  // ----- Master read data mode ------
+  // Set USI to sample data from master. Next USI_SLAVE_GET_DATA_AND_SEND_ACK.
+  case USI_SLAVE_REQUEST_DATA:
+    USI_TWI_Overflow_State = USI_SLAVE_GET_DATA_AND_SEND_ACK;
+ 604:	85 e0       	ldi	r24, 0x05	; 5
+ 606:	80 93 c0 00 	sts	0x00C0, r24	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:272
+    SET_USI_TO_READ_DATA();
+ 60a:	d6 98       	cbi	0x1a, 6	; 26
+ 60c:	f2 cf       	rjmp	.-28     	; 0x5f2 <__vector_16+0xd4>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:302
+      TWI_RxHead            = tmpRxHead;
+      TWI_RxBuf[TWI_RxHead] = tmpUSIDR;
+      SET_USI_TO_SEND_ACK();
+    } else // If the buffer is full then:
+    {
+      SET_USI_TO_SEND_NACK();
+ 60e:	d6 98       	cbi	0x1a, 6	; 26
+ 610:	ce cf       	rjmp	.-100    	; 0x5ae <__vector_16+0x90>
+
+00000612 <__vector_15>:
+__vector_15():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:165
+ISR(USI_START_VECTOR)
+#elif __ICCAVR__
+#pragma vector = USI_START_VECTOR
+__interrupt void USI_Start_Condition_ISR(void)
+#endif
+{
+ 612:	1f 92       	push	r1
+ 614:	0f 92       	push	r0
+ 616:	0f b6       	in	r0, 0x3f	; 63
+ 618:	0f 92       	push	r0
+ 61a:	11 24       	eor	r1, r1
+ 61c:	8f 93       	push	r24
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:178
+      // reset rx buffer
+      TWI_RxTail = tmpRxHead;
+    }
+  }
+
+  USI_TWI_Overflow_State = USI_SLAVE_CHECK_ADDRESS;
+ 61e:	10 92 c0 00 	sts	0x00C0, r1	; 0x8000c0 <USI_TWI_Overflow_State>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:179
+  DDR_USI &= ~(1 << PORT_USI_SDA); // Set SDA as input
+ 622:	d6 98       	cbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:180
+  while ((tmpPin = (PIN_USI_CL & (1 << PORT_USI_SCL))) && ((PIN_USI & (1 << PIN_USI_SDA)) == 0))
+ 624:	cc 9b       	sbis	0x19, 4	; 25
+ 626:	04 c0       	rjmp	.+8      	; 0x630 <__vector_15+0x1e>
+ 628:	ce 9b       	sbis	0x19, 6	; 25
+ 62a:	fc cf       	rjmp	.-8      	; 0x624 <__vector_15+0x12>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:185
+    ; // Wait for SCL to go low to ensure the "Start Condition" has completed.
+        // If a Stop condition arises then leave the interrupt to prevent waiting forever.
+  if (tmpPin) {
+    // Stop Condition (waiting for next Start Condition)
+    USICR = (1 << USISIE) | (0 << USIOIE) | // Enable Start Condition Interrupt. Disable Overflow Interrupt.
+ 62c:	88 ea       	ldi	r24, 0xA8	; 168
+ 62e:	01 c0       	rjmp	.+2      	; 0x632 <__vector_15+0x20>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:192
+                                            // to first Start Condition (potential failure)
+            (1 << USICS1) | (0 << USICS0) | (0 << USICLK) | // Shift Register Clock Source = External, positive edge
+            (0 << USITC);
+  } else {
+    // really Start Condition (Enable Overflow Interrupt)
+    USICR = (1 << USISIE) | (1 << USIOIE)
+ 630:	88 ef       	ldi	r24, 0xF8	; 248
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:185
+  while ((tmpPin = (PIN_USI_CL & (1 << PORT_USI_SCL))) && ((PIN_USI & (1 << PIN_USI_SDA)) == 0))
+    ; // Wait for SCL to go low to ensure the "Start Condition" has completed.
+        // If a Stop condition arises then leave the interrupt to prevent waiting forever.
+  if (tmpPin) {
+    // Stop Condition (waiting for next Start Condition)
+    USICR = (1 << USISIE) | (0 << USIOIE) | // Enable Start Condition Interrupt. Disable Overflow Interrupt.
+ 632:	8d b9       	out	0x0d, r24	; 13
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:198
+            | // Enable Overflow and Start Condition Interrupt. (Keep StartCondInt to detect RESTART)
+            (1 << USIWM1) | (1 << USIWM0) |                 // Set USI in Two-wire mode.
+            (1 << USICS1) | (0 << USICS0) | (0 << USICLK) | // Shift Register Clock Source = External, positive edge
+            (0 << USITC);
+  }
+  USISR = (1 << USI_START_COND_INT) | (1 << USIOIF) | (1 << USIPF) | (1 << USIDC) | // Clear flags
+ 634:	80 ef       	ldi	r24, 0xF0	; 240
+ 636:	8e b9       	out	0x0e, r24	; 14
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Slave/USI_TWI_Slave.c:200
+          (0x0 << USICNT0); // Set USI to sample 8 bits i.e. count 16 external pin toggles.
+}
+ 638:	8f 91       	pop	r24
+ 63a:	0f 90       	pop	r0
+ 63c:	0f be       	out	0x3f, r0	; 63
+ 63e:	0f 90       	pop	r0
+ 640:	1f 90       	pop	r1
+ 642:	18 95       	reti
+
+00000644 <main>:
+init():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:1138
+*/
+
+  // Use the Millis Timer for fast PWM (unless it doesn't have an output).
+  #if (TIMER_TO_USE_FOR_MILLIS == 0)
+    #if defined(WGM01) // if Timer0 has PWM
+      TCCR0A = (1<<WGM01) | (1<<WGM00);
+ 644:	83 e0       	ldi	r24, 0x03	; 3
+ 646:	80 bf       	out	0x30, r24	; 48
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:1141
+    #endif
+    #if defined(TCCR0B) //The x61 has a wacky Timer0!
+      TCCR0B = (MillisTimer_Prescale_Index << CS00);
+ 648:	83 bf       	out	0x33, r24	; 51
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:1162
+    TCCR1A = 1<<WGM10;
+    TCCR1B = (1<<WGM12) | (MillisTimer_Prescale_Index << CS10);
+  #endif
+
+  // this needs to be called before setup() or some functions won't work there
+  sei();
+ 64a:	78 94       	sei
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:1169
+  #ifndef DISABLEMILLIS
+    // Enable the overflow interrupt (this is the basic system tic-toc for millis)
+    #if defined(TIMSK) && defined(TOIE0) && (TIMER_TO_USE_FOR_MILLIS == 0)
+      sbi(TIMSK, TOIE0);
+    #elif defined(TIMSK0) && defined(TOIE0) && (TIMER_TO_USE_FOR_MILLIS == 0)
+      sbi(TIMSK0, TOIE0);
+ 64c:	99 b7       	in	r25, 0x39	; 57
+ 64e:	91 60       	ori	r25, 0x01	; 1
+ 650:	99 bf       	out	0x39, r25	; 57
+initToneTimerInternal():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:972
+    #elif (TIMER_TO_USE_FOR_TONE == 1 ) && defined(__AVR_ATtinyX7__)
+      TCCR1A = (1<<COM1A1)|(1<<COM1B1)|(1<<WGM10);
+      TCCR1B = (ToneTimer_Prescale_Index << CS10);
+    #elif (TIMER_TO_USE_FOR_TONE == 1) // x4, x8, x313,
+      // Use the Tone Timer for phase correct PWM
+      TCCR1A = (1<<WGM10);
+ 652:	91 e0       	ldi	r25, 0x01	; 1
+ 654:	9f bd       	out	0x2f, r25	; 47
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:973
+      TCCR1B = (0<<WGM12) | (0<<WGM13) | (ToneTimer_Prescale_Index << CS10); //set the clock
+ 656:	8e bd       	out	0x2e, r24	; 46
+init():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:1214
+  #if defined( INITIALIZE_ANALOG_TO_DIGITAL_CONVERTER ) && INITIALIZE_ANALOG_TO_DIGITAL_CONVERTER
+    #if defined(ADCSRA)
+      // set a2d prescale factor
+      // ADCSRA = (ADCSRA & ~((1<<ADPS2)|(1<<ADPS1)|(1<<ADPS0))) | (ADC_ARDUINO_PRESCALER << ADPS0) | (1<<ADEN);
+      // dude, this is being called on startup. We know that ADCSRA is 0! Why add a RMW cycle?!
+      ADCSRA = (ADC_ARDUINO_PRESCALER << ADPS0) | (1<<ADEN);
+ 658:	86 e8       	ldi	r24, 0x86	; 134
+ 65a:	86 b9       	out	0x06, r24	; 6
+setup():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:16
+const int led = PIN_PB2;
+
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+void setup() {
+  lcd.begin(16,2);      //Ecran de 2 lignes et 16 colones
+ 65c:	82 e0       	ldi	r24, 0x02	; 2
+ 65e:	80 de       	rcall	.-768    	; 0x360 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]>
+begin():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:365
+
+// Public Methods //////////////////////////////////////////////////////////////
+
+void TwoWire::begin(void) {
+  BufferIndex = 0;
+  BufferLength = 0;
+ 660:	10 92 cb 00 	sts	0x00CB, r1	; 0x8000cb <TwoWire::BufferLength>
+USI_TWI_Master_Initialise():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:61
+{
+  #ifdef PUE_USI
+  PUE_USI |=(1 << PIN_USI_SDA);
+  PUE_USI_CL |=(1 << PIN_USI_SCL);
+  #endif
+  PORT_USI |= (1 << PIN_USI_SDA); // Enable pullup on SDA, to set high as released state.
+ 664:	de 9a       	sbi	0x1b, 6	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:62
+  PORT_USI_CL |= (1 << PIN_USI_SCL); // Enable pullup on SCL, to set high as released state.
+ 666:	dc 9a       	sbi	0x1b, 4	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:64
+
+  DDR_USI_CL |= (1 << PIN_USI_SCL); // Enable SCL as output.
+ 668:	d4 9a       	sbi	0x1a, 4	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:65
+  DDR_USI |= (1 << PIN_USI_SDA); // Enable SDA as output.
+ 66a:	d6 9a       	sbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:67
+
+  USIDR = 0xFF;                                           // Preload dataregister with "released level" data.
+ 66c:	8f ef       	ldi	r24, 0xFF	; 255
+ 66e:	8f b9       	out	0x0f, r24	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:68
+  USICR = (0 << USISIE) | (0 << USIOIE) |                 // Disable Interrupts.
+ 670:	8a e2       	ldi	r24, 0x2A	; 42
+ 672:	8d b9       	out	0x0d, r24	; 13
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:72
+          (1 << USIWM1) | (0 << USIWM0) |                 // Set USI in Two-wire mode.
+          (1 << USICS1) | (0 << USICS0) | (1 << USICLK) | // Software stobe as counter clock source
+          (0 << USITC);
+  USISR = (1 << USISIF) | (1 << USIOIF) | (1 << USIPF) | (1 << USIDC) | // Clear flags,
+ 674:	80 ef       	ldi	r24, 0xF0	; 240
+ 676:	8e b9       	out	0x0e, r24	; 14
+setup():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:18
+  Wire.begin();         //Démarre le bus I2c
+  pinMode(led, OUTPUT); //Active la LED
+ 678:	88 e0       	ldi	r24, 0x08	; 8
+ 67a:	78 dd       	rcall	.-1296   	; 0x16c <pinMode.constprop.13>
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 67c:	58 e2       	ldi	r21, 0x28	; 40
+ 67e:	d5 2e       	mov	r13, r21
+ 680:	60 e2       	ldi	r22, 0x20	; 32
+ 682:	c6 2e       	mov	r12, r22
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:202
+      *(msg++) = USI_TWI_Master_Transfer(tempUSISR_8bit);
+
+      /* Prepare to generate ACK (or NACK in case of End Of Transmission) */
+      if (msgSize == 1) // If transmission of last byte was performed.
+      {
+        USIDR = 0xFF; // Load NACK to confirm End Of Transmission.
+ 684:	bb 24       	eor	r11, r11
+ 686:	ba 94       	dec	r11
+USI_TWI_Master_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:264
+  PORT_USI |= (1 << PIN_USI_SDA); // Release SDA.
+  if (USI_TWI_MASTER_SPEED) DELAY_T2TWI_FM; else DELAY_T2TWI;
+
+#ifdef SIGNAL_VERIFY
+  if (!(USISR & (1 << USIPF))) {
+    USI_TWI_state.errorState = USI_TWI_MISSING_STOP_CON;
+ 688:	78 e0       	ldi	r23, 0x08	; 8
+ 68a:	a7 2e       	mov	r10, r23
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:188
+      DDR_USI &= ~(1 << PIN_USI_SDA); // Enable SDA as input.
+      if (USI_TWI_Master_Transfer(tempUSISR_1bit) & (1 << TWI_NACK_BIT)) {
+        if (USI_TWI_state.addressMode)
+          USI_TWI_state.errorState = USI_TWI_NO_ACK_ON_ADDRESS;
+        else
+          USI_TWI_state.errorState = USI_TWI_NO_ACK_ON_DATA;
+ 68c:	e5 e0       	ldi	r30, 0x05	; 5
+ 68e:	9e 2e       	mov	r9, r30
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+    // us is at least 4, divided by 4 gives us 1 (no zero delay bug)
+    us >>= 2; // us div 4, = 4 cycles
+  #endif
+
+  // busy wait
+  __asm__ __volatile__ (
+ 690:	0c e9       	ldi	r16, 0x9C	; 156
+ 692:	1f e0       	ldi	r17, 0x0F	; 15
+main():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:25
+
+//Testeur des adresses de 1 à 126, s'arrête à la première qui répond
+void loop(){
+  int adresse, trouve = 0;
+
+  for (adresse = 1; adresse <127&& trouve ==0; adresse++){  //Teste les adresse de 1 à 126 et s'arrête à la première qui répond
+ 694:	ee 24       	eor	r14, r14
+ 696:	e3 94       	inc	r14
+ 698:	f1 2c       	mov	r15, r1
+beginTransmission():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:467
+  transmitting = 1;
+  // set address of targeted slave and write mode
+  Buffer[0] = (address << TWI_ADR_BITS) | (0 << TWI_READ_BIT);
+  // reset tx buffer iterator vars
+  BufferIndex = 1; // reserved by slave address
+  BufferLength = BufferIndex;
+ 69a:	77 24       	eor	r7, r7
+ 69c:	73 94       	inc	r7
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:116
+
+  unsigned char tempUSISR_1bit = (1 << USISIF) | (1 << USIOIF) | (1 << USIPF) | (1 << USIDC) | (0xE << USICNT0);
+  // Prepare register value to: Clear flags, and set USI to shift 1 bit i.e. count 2 clock edges.
+
+  USI_TWI_state.errorState  = 0;
+  USI_TWI_state.addressMode = TRUE;
+ 69e:	23 e0       	ldi	r18, 0x03	; 3
+ 6a0:	62 2e       	mov	r6, r18
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:186
+
+      /* Clock and verify (N)ACK from slave */
+      DDR_USI &= ~(1 << PIN_USI_SDA); // Enable SDA as input.
+      if (USI_TWI_Master_Transfer(tempUSISR_1bit) & (1 << TWI_NACK_BIT)) {
+        if (USI_TWI_state.addressMode)
+          USI_TWI_state.errorState = USI_TWI_NO_ACK_ON_ADDRESS;
+ 6a2:	36 e0       	ldi	r19, 0x06	; 6
+ 6a4:	53 2e       	mov	r5, r19
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:168
+  PORT_USI_CL &= ~(1 << PIN_USI_SCL); // Pull SCL LOW.
+  PORT_USI |= (1 << PIN_USI_SDA);  // Release SDA.
+
+#ifdef SIGNAL_VERIFY
+  if (!(USISR & (1 << USISIF))) {
+    USI_TWI_state.errorState = USI_TWI_MISSING_START_CON;
+ 6a6:	47 e0       	ldi	r20, 0x07	; 7
+ 6a8:	44 2e       	mov	r4, r20
+beginTransmission():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:464
+
+void TwoWire::beginTransmission(uint8_t address) {
+  // indicate that we are transmitting
+  transmitting = 1;
+  // set address of targeted slave and write mode
+  Buffer[0] = (address << TWI_ADR_BITS) | (0 << TWI_READ_BIT);
+ 6aa:	8e 2d       	mov	r24, r14
+ 6ac:	88 0f       	add	r24, r24
+ 6ae:	80 93 9c 00 	sts	0x009C, r24	; 0x80009c <__data_end>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:467
+  // reset tx buffer iterator vars
+  BufferIndex = 1; // reserved by slave address
+  BufferLength = BufferIndex;
+ 6b2:	70 92 cb 00 	sts	0x00CB, r7	; 0x8000cb <TwoWire::BufferLength>
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:116
+
+  unsigned char tempUSISR_1bit = (1 << USISIF) | (1 << USIOIF) | (1 << USIPF) | (1 << USIDC) | (0xE << USICNT0);
+  // Prepare register value to: Clear flags, and set USI to shift 1 bit i.e. count 2 clock edges.
+
+  USI_TWI_state.errorState  = 0;
+  USI_TWI_state.addressMode = TRUE;
+ 6b6:	60 92 ca 00 	sts	0x00CA, r6	; 0x8000ca <USI_TWI_state>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:152
+  {
+    USI_TWI_state.masterWriteDataMode = TRUE;
+  }
+
+  /* Release SCL to ensure that (repeated) Start can be performed */
+  PORT_USI_CL |= (1 << PIN_USI_SCL); // Release SCL.
+ 6ba:	dc 9a       	sbi	0x1b, 4	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:153
+  while (!(PIN_USI_CL & (1 << PIN_USI_SCL)))
+ 6bc:	cc 9b       	sbis	0x19, 4	; 25
+ 6be:	fe cf       	rjmp	.-4      	; 0x6bc <main+0x78>
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 6c0:	8d 2d       	mov	r24, r13
+ 6c2:	8a 95       	dec	r24
+ 6c4:	f1 f7       	brne	.-4      	; 0x6c2 <main+0x7e>
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:159
+    ; // Verify that SCL becomes high.
+  if (USI_TWI_MASTER_SPEED) DELAY_T4TWI_FM; // Delay for T4TWI if TWI_FAST_MODE
+  else DELAY_T2TWI;    // Delay for T2TWI if TWI_STANDARD_MODE
+
+  /* Generate Start Condition */
+  PORT_USI &= ~(1 << PIN_USI_SDA); // Force SDA LOW.
+ 6c6:	de 98       	cbi	0x1b, 6	; 27
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 6c8:	8c 2d       	mov	r24, r12
+ 6ca:	8a 95       	dec	r24
+ 6cc:	f1 f7       	brne	.-4      	; 0x6ca <main+0x86>
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:163
+
+  if (USI_TWI_MASTER_SPEED) DELAY_T4TWI_FM; else DELAY_T4TWI; // UGGGGLLLYYYYY - but if you never call clock() which is the only thing that could change USI_TWI_MASTER_SPEED, should be optimized out
+
+  PORT_USI_CL &= ~(1 << PIN_USI_SCL); // Pull SCL LOW.
+ 6ce:	dc 98       	cbi	0x1b, 4	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:164
+  PORT_USI |= (1 << PIN_USI_SDA);  // Release SDA.
+ 6d0:	de 9a       	sbi	0x1b, 6	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:167
+
+#ifdef SIGNAL_VERIFY
+  if (!(USISR & (1 << USISIF))) {
+ 6d2:	77 99       	sbic	0x0e, 7	; 14
+ 6d4:	4e c0       	rjmp	.+156    	; 0x772 <main+0x12e>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:168
+    USI_TWI_state.errorState = USI_TWI_MISSING_START_CON;
+ 6d6:	40 92 ca 00 	sts	0x00CA, r4	; 0x8000ca <USI_TWI_state>
+endTransmission():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:481
+  uint8_t ret = USI_TWI_Start_Transceiver_With_Data_Stop(Buffer,
+                                                         BufferLength,
+                                                         sendStop);
+  // reset tx buffer iterator vars
+  BufferIndex = 0;
+  BufferLength = 0;
+ 6da:	10 92 cb 00 	sts	0x00CB, r1	; 0x8000cb <TwoWire::BufferLength>
+ 6de:	d0 e0       	ldi	r29, 0x00	; 0
+ 6e0:	c0 e0       	ldi	r28, 0x00	; 0
+loop():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:25
+ 6e2:	8f ef       	ldi	r24, 0xFF	; 255
+ 6e4:	e8 1a       	sub	r14, r24
+ 6e6:	f8 0a       	sbc	r15, r24
+ 6e8:	8f e7       	ldi	r24, 0x7F	; 127
+ 6ea:	e8 16       	cp	r14, r24
+ 6ec:	f1 04       	cpc	r15, r1
+ 6ee:	11 f0       	breq	.+4      	; 0x6f4 <main+0xb0>
+ 6f0:	20 97       	sbiw	r28, 0x00	; 0
+ 6f2:	d9 f2       	breq	.-74     	; 0x6aa <main+0x66>
+clear():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:178
+}
+
+/********** high level commands, for the user! */
+void LiquidCrystal::clear()
+{
+  command(LCD_CLEARDISPLAY);  // clear display, set cursor position to zero
+ 6f4:	81 e0       	ldi	r24, 0x01	; 1
+ 6f6:	2f de       	rcall	.-930    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+delayMicroseconds():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:833
+ 6f8:	c8 01       	movw	r24, r16
+ 6fa:	01 97       	sbiw	r24, 0x01	; 1
+ 6fc:	f1 f7       	brne	.-4      	; 0x6fa <main+0xb6>
+loop():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:36
+
+//Dans le " for(...){", adresse=1 signifie qu'on part de l'adresse 1; adresse <127 signifie que l'adresse ne dépassera pas 126 car l'adresse I2C tient sur 7 bits;
+//trouve ==0 permet de continuer le chercheur d'adresse tant qu'aucun module ne répond et adresse++ permet de passer à l'adresse suivante
+
+lcd.clear();
+if (trouve !=0){
+ 6fe:	20 97       	sbiw	r28, 0x00	; 0
+ 700:	09 f4       	brne	.+2      	; 0x704 <main+0xc0>
+ 702:	74 c0       	rjmp	.+232    	; 0x7ec <main+0x1a8>
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:37
+  lcd.print( "L'adresse trouvee :");        // Ligne 1 de l'écran
+ 704:	88 e6       	ldi	r24, 0x68	; 104
+ 706:	90 e0       	ldi	r25, 0x00	; 0
+ 708:	8f dd       	rcall	.-1250   	; 0x228 <Print::print(char const*) [clone .constprop.6]>
+setCursor():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:194
+{
+  const size_t max_lines = sizeof(_row_offsets) / sizeof(*_row_offsets);
+  if ( row >= max_lines ) {
+    row = max_lines - 1;    // we count rows starting w/0
+  }
+  if ( row >= _numlines ) {
+ 70a:	e0 91 df 00 	lds	r30, 0x00DF	; 0x8000df <lcd+0x13>
+ 70e:	e2 30       	cpi	r30, 0x02	; 2
+ 710:	08 f0       	brcs	.+2      	; 0x714 <main+0xd0>
+ 712:	6a c0       	rjmp	.+212    	; 0x7e8 <main+0x1a4>
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:195
+    row = _numlines - 1;    // we count rows starting w/0
+ 714:	e1 50       	subi	r30, 0x01	; 1
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:198
+  }
+  
+  command(LCD_SETDDRAMADDR | (col + _row_offsets[row]));
+ 716:	f0 e0       	ldi	r31, 0x00	; 0
+ 718:	e4 53       	subi	r30, 0x34	; 52
+ 71a:	ff 4f       	sbci	r31, 0xFF	; 255
+ 71c:	84 89       	ldd	r24, Z+20	; 0x14
+ 71e:	80 68       	ori	r24, 0x80	; 128
+ 720:	1a de       	rcall	.-972    	; 0x356 <LiquidCrystal::command(unsigned char) [clone .constprop.16]>
+loop():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:39
+  lcd.setCursor(0, 1);                      // Ligne 2 de l'écran
+  lcd.print("0x");                          
+ 722:	8c e7       	ldi	r24, 0x7C	; 124
+ 724:	90 e0       	ldi	r25, 0x00	; 0
+ 726:	80 dd       	rcall	.-1280   	; 0x228 <Print::print(char const*) [clone .constprop.6]>
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:40
+  if (trouve < 16) lcd.print("0");          //Garde 2 chiffres : Affiche 0x08 et non 0x8
+ 728:	60 97       	sbiw	r28, 0x10	; 16
+ 72a:	1c f4       	brge	.+6      	; 0x732 <main+0xee>
+ 72c:	8f e7       	ldi	r24, 0x7F	; 127
+ 72e:	90 e0       	ldi	r25, 0x00	; 0
+ 730:	7b dd       	rcall	.-1290   	; 0x228 <Print::print(char const*) [clone .constprop.6]>
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:41
+  digitalWrite(led, HIGH);                  //Si un module de trouvé, alors la led s'allume
+ 732:	61 e0       	ldi	r22, 0x01	; 1
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:44
+}else{
+  lcd.print("Aucun module correspondant");
+  digitalWrite(led, LOW);                   //Si aucune addresse ne correspond au module testé, alors la led restera éteinte
+ 734:	88 e0       	ldi	r24, 0x08	; 8
+ 736:	3b dd       	rcall	.-1418   	; 0x1ae <digitalWrite>
+delay():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:518
+  void yield(void) __attribute__ ((weak, alias("__empty")));
+
+  void delay(unsigned long ms)
+  {
+    #if (F_CPU>=1000000L)
+    uint16_t start = (uint16_t)micros();
+ 738:	db dc       	rcall	.-1610   	; 0xf0 <micros>
+ 73a:	eb 01       	movw	r28, r22
+ 73c:	88 ee       	ldi	r24, 0xE8	; 232
+ 73e:	48 2e       	mov	r4, r24
+ 740:	83 e0       	ldi	r24, 0x03	; 3
+ 742:	58 2e       	mov	r5, r24
+ 744:	61 2c       	mov	r6, r1
+ 746:	71 2c       	mov	r7, r1
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:522
+
+    while (ms > 0) {
+      yield();
+      while (((uint16_t)micros() - start) >= 1000 && ms) {
+ 748:	d3 dc       	rcall	.-1626   	; 0xf0 <micros>
+ 74a:	6c 1b       	sub	r22, r28
+ 74c:	7d 0b       	sbc	r23, r29
+ 74e:	68 3e       	cpi	r22, 0xE8	; 232
+ 750:	73 40       	sbci	r23, 0x03	; 3
+ 752:	08 f4       	brcc	.+2      	; 0x756 <main+0x112>
+ 754:	50 c0       	rjmp	.+160    	; 0x7f6 <main+0x1b2>
+ 756:	41 14       	cp	r4, r1
+ 758:	51 04       	cpc	r5, r1
+ 75a:	61 04       	cpc	r6, r1
+ 75c:	71 04       	cpc	r7, r1
+ 75e:	09 f4       	brne	.+2      	; 0x762 <main+0x11e>
+ 760:	99 cf       	rjmp	.-206    	; 0x694 <main+0x50>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:523
+        ms--;
+ 762:	81 e0       	ldi	r24, 0x01	; 1
+ 764:	48 1a       	sub	r4, r24
+ 766:	51 08       	sbc	r5, r1
+ 768:	61 08       	sbc	r6, r1
+ 76a:	71 08       	sbc	r7, r1
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:524
+        start += 1000;
+ 76c:	c8 51       	subi	r28, 0x18	; 24
+ 76e:	dc 4f       	sbci	r29, 0xFC	; 252
+ 770:	eb cf       	rjmp	.-42     	; 0x748 <main+0x104>
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:176
+#endif
+
+  /*Write address and Read/Write data */
+  do {
+    /* If masterWrite cycle (or initial address transmission)*/
+    if (USI_TWI_state.addressMode || USI_TWI_state.masterWriteDataMode) {
+ 772:	80 91 ca 00 	lds	r24, 0x00CA	; 0x8000ca <USI_TWI_state>
+ 776:	83 70       	andi	r24, 0x03	; 3
+ 778:	59 f1       	breq	.+86     	; 0x7d0 <main+0x18c>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:178
+      /* Write a byte */
+      PORT_USI_CL &= ~(1 << PIN_USI_SCL);         // Pull SCL LOW.
+ 77a:	dc 98       	cbi	0x1b, 4	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:179
+      USIDR = *(msg++);                        // Setup data.
+ 77c:	80 91 9c 00 	lds	r24, 0x009C	; 0x80009c <__data_end>
+ 780:	8f b9       	out	0x0f, r24	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:180
+      USI_TWI_Master_Transfer(tempUSISR_8bit); // Send 8 bits on bus.
+ 782:	80 ef       	ldi	r24, 0xF0	; 240
+ 784:	db dc       	rcall	.-1610   	; 0x13c <USI_TWI_Master_Transfer>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:183
+
+      /* Clock and verify (N)ACK from slave */
+      DDR_USI &= ~(1 << PIN_USI_SDA); // Enable SDA as input.
+ 786:	d6 98       	cbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:184
+      if (USI_TWI_Master_Transfer(tempUSISR_1bit) & (1 << TWI_NACK_BIT)) {
+ 788:	8e ef       	ldi	r24, 0xFE	; 254
+ 78a:	d8 dc       	rcall	.-1616   	; 0x13c <USI_TWI_Master_Transfer>
+ 78c:	80 ff       	sbrs	r24, 0
+ 78e:	0a c0       	rjmp	.+20     	; 0x7a4 <main+0x160>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:185
+        if (USI_TWI_state.addressMode)
+ 790:	80 91 ca 00 	lds	r24, 0x00CA	; 0x8000ca <USI_TWI_state>
+ 794:	80 ff       	sbrs	r24, 0
+ 796:	03 c0       	rjmp	.+6      	; 0x79e <main+0x15a>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:186
+          USI_TWI_state.errorState = USI_TWI_NO_ACK_ON_ADDRESS;
+ 798:	50 92 ca 00 	sts	0x00CA, r5	; 0x8000ca <USI_TWI_state>
+ 79c:	9e cf       	rjmp	.-196    	; 0x6da <main+0x96>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:188
+        else
+          USI_TWI_state.errorState = USI_TWI_NO_ACK_ON_DATA;
+ 79e:	90 92 ca 00 	sts	0x00CA, r9	; 0x8000ca <USI_TWI_state>
+ 7a2:	9b cf       	rjmp	.-202    	; 0x6da <main+0x96>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:191
+        return (FALSE);
+      }
+      USI_TWI_state.addressMode = FALSE; // Only perform address transmission once.
+ 7a4:	80 91 ca 00 	lds	r24, 0x00CA	; 0x8000ca <USI_TWI_state>
+ 7a8:	8e 7f       	andi	r24, 0xFE	; 254
+ 7aa:	80 93 ca 00 	sts	0x00CA, r24	; 0x8000ca <USI_TWI_state>
+USI_TWI_Master_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:254
+ Function for generating a TWI Stop Condition. Used to release
+ the TWI bus.
+---------------------------------------------------------------*/
+unsigned char USI_TWI_Master_Stop(void)
+{
+  PORT_USI &= ~(1 << PIN_USI_SDA); // Pull SDA low.
+ 7ae:	de 98       	cbi	0x1b, 6	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:255
+  PORT_USI_CL |= (1 << PIN_USI_SCL);  // Release SCL.
+ 7b0:	dc 9a       	sbi	0x1b, 4	; 27
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:256
+  while (!(PIN_USI_CL & (1 << PIN_USI_SCL)))
+ 7b2:	cc 9b       	sbis	0x19, 4	; 25
+ 7b4:	fe cf       	rjmp	.-4      	; 0x7b2 <main+0x16e>
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 7b6:	8c 2d       	mov	r24, r12
+ 7b8:	8a 95       	dec	r24
+ 7ba:	f1 f7       	brne	.-4      	; 0x7b8 <main+0x174>
+USI_TWI_Master_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:259
+    ; // Wait for SCL to go high.
+  if (USI_TWI_MASTER_SPEED) DELAY_T4TWI_FM; else DELAY_T4TWI;
+  PORT_USI |= (1 << PIN_USI_SDA); // Release SDA.
+ 7bc:	de 9a       	sbi	0x1b, 6	; 27
+_delay_loop_1():
+c:\users\elethiais\appdata\local\arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7\avr\include\util/delay_basic.h:83
+ 7be:	8d 2d       	mov	r24, r13
+ 7c0:	8a 95       	dec	r24
+ 7c2:	f1 f7       	brne	.-4      	; 0x7c0 <main+0x17c>
+USI_TWI_Master_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:263
+  if (USI_TWI_MASTER_SPEED) DELAY_T2TWI_FM; else DELAY_T2TWI;
+
+#ifdef SIGNAL_VERIFY
+  if (!(USISR & (1 << USIPF))) {
+ 7c4:	75 9b       	sbis	0x0e, 5	; 14
+ 7c6:	0d c0       	rjmp	.+26     	; 0x7e2 <main+0x19e>
+endTransmission():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src/Wire.cpp:481
+ 7c8:	10 92 cb 00 	sts	0x00CB, r1	; 0x8000cb <TwoWire::BufferLength>
+ 7cc:	e7 01       	movw	r28, r14
+ 7ce:	89 cf       	rjmp	.-238    	; 0x6e2 <main+0x9e>
+USI_TWI_Start_Transceiver_With_Data_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:196
+      USI_TWI_state.addressMode = FALSE; // Only perform address transmission once.
+    }
+    /* Else masterRead cycle*/
+    else {
+      /* Read a data byte */
+      DDR_USI &= ~(1 << PIN_USI_SDA); // Enable SDA as input.
+ 7d0:	d6 98       	cbi	0x1a, 6	; 26
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:197
+      *(msg++) = USI_TWI_Master_Transfer(tempUSISR_8bit);
+ 7d2:	80 ef       	ldi	r24, 0xF0	; 240
+ 7d4:	b3 dc       	rcall	.-1690   	; 0x13c <USI_TWI_Master_Transfer>
+ 7d6:	80 93 9c 00 	sts	0x009C, r24	; 0x80009c <__data_end>
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:202
+
+      /* Prepare to generate ACK (or NACK in case of End Of Transmission) */
+      if (msgSize == 1) // If transmission of last byte was performed.
+      {
+        USIDR = 0xFF; // Load NACK to confirm End Of Transmission.
+ 7da:	bf b8       	out	0x0f, r11	; 15
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:206
+      } else {
+        USIDR = 0x00; // Load ACK. Set data register bit 7 (output for SDA) low.
+      }
+      USI_TWI_Master_Transfer(tempUSISR_1bit); // Generate ACK/NACK.
+ 7dc:	8e ef       	ldi	r24, 0xFE	; 254
+ 7de:	ae dc       	rcall	.-1700   	; 0x13c <USI_TWI_Master_Transfer>
+ 7e0:	e6 cf       	rjmp	.-52     	; 0x7ae <main+0x16a>
+USI_TWI_Master_Stop():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\libraries\Wire\src\USI_TWI_Master/USI_TWI_Master.c:264
+  PORT_USI |= (1 << PIN_USI_SDA); // Release SDA.
+  if (USI_TWI_MASTER_SPEED) DELAY_T2TWI_FM; else DELAY_T2TWI;
+
+#ifdef SIGNAL_VERIFY
+  if (!(USISR & (1 << USIPF))) {
+    USI_TWI_state.errorState = USI_TWI_MISSING_STOP_CON;
+ 7e2:	a0 92 ca 00 	sts	0x00CA, r10	; 0x8000ca <USI_TWI_state>
+ 7e6:	f0 cf       	rjmp	.-32     	; 0x7c8 <main+0x184>
+setCursor():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:194
+{
+  const size_t max_lines = sizeof(_row_offsets) / sizeof(*_row_offsets);
+  if ( row >= max_lines ) {
+    row = max_lines - 1;    // we count rows starting w/0
+  }
+  if ( row >= _numlines ) {
+ 7e8:	e1 e0       	ldi	r30, 0x01	; 1
+ 7ea:	95 cf       	rjmp	.-214    	; 0x716 <main+0xd2>
+loop():
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:43
+  lcd.setCursor(0, 1);                      // Ligne 2 de l'écran
+  lcd.print("0x");                          
+  if (trouve < 16) lcd.print("0");          //Garde 2 chiffres : Affiche 0x08 et non 0x8
+  digitalWrite(led, HIGH);                  //Si un module de trouvé, alors la led s'allume
+}else{
+  lcd.print("Aucun module correspondant");
+ 7ec:	81 e8       	ldi	r24, 0x81	; 129
+ 7ee:	90 e0       	ldi	r25, 0x00	; 0
+ 7f0:	1b dd       	rcall	.-1482   	; 0x228 <Print::print(char const*) [clone .constprop.6]>
+E:\Ciel2\Scanner I2C LCD\Projet Scanner LCD Enzo\Code\Code\Scanner_I2C/Scanner_I2C.ino:44
+  digitalWrite(led, LOW);                   //Si aucune addresse ne correspond au module testé, alors la led restera éteinte
+ 7f2:	60 e0       	ldi	r22, 0x00	; 0
+ 7f4:	9f cf       	rjmp	.-194    	; 0x734 <main+0xf0>
+delay():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/wiring.c:520
+  void delay(unsigned long ms)
+  {
+    #if (F_CPU>=1000000L)
+    uint16_t start = (uint16_t)micros();
+
+    while (ms > 0) {
+ 7f6:	41 14       	cp	r4, r1
+ 7f8:	51 04       	cpc	r5, r1
+ 7fa:	61 04       	cpc	r6, r1
+ 7fc:	71 04       	cpc	r7, r1
+ 7fe:	09 f0       	breq	.+2      	; 0x802 <main+0x1be>
+ 800:	a3 cf       	rjmp	.-186    	; 0x748 <main+0x104>
+ 802:	48 cf       	rjmp	.-368    	; 0x694 <main+0x50>
+
+00000804 <_GLOBAL__sub_I_lcd>:
+_ZN5PrintC2Ev():
+C:\Users\elethiais\AppData\Local\Arduino15\packages\ATTinyCore\hardware\avr\1.5.2\cores\tiny/Print.h:75
+    size_t printNumber(unsigned long, uint8_t);
+    size_t printFloat(double, uint8_t);
+  protected:
+    void setWriteError(int err = 1) { write_error = err; }
+  public:
+    Print() : write_error(0) {}
+ 804:	ec ec       	ldi	r30, 0xCC	; 204
+ 806:	f0 e0       	ldi	r31, 0x00	; 0
+ 808:	13 82       	std	Z+3, r1	; 0x03
+ 80a:	12 82       	std	Z+2, r1	; 0x02
+__base_ctor ():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:48
+{
+  init(1, rs, rw, enable, d0, d1, d2, d3, 0, 0, 0, 0);
+}
+
+LiquidCrystal::LiquidCrystal(uint8_t rs,  uint8_t enable,
+			     uint8_t d0, uint8_t d1, uint8_t d2, uint8_t d3)
+ 80c:	84 e6       	ldi	r24, 0x64	; 100
+ 80e:	90 e0       	ldi	r25, 0x00	; 0
+ 810:	91 83       	std	Z+1, r25	; 0x01
+ 812:	80 83       	st	Z, r24
+init():
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:57
+
+void LiquidCrystal::init(uint8_t fourbitmode, uint8_t rs, uint8_t rw, uint8_t enable,
+			 uint8_t d0, uint8_t d1, uint8_t d2, uint8_t d3,
+			 uint8_t d4, uint8_t d5, uint8_t d6, uint8_t d7)
+{
+  _rs_pin = rs;
+ 814:	14 82       	std	Z+4, r1	; 0x04
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:58
+  _rw_pin = rw;
+ 816:	8f ef       	ldi	r24, 0xFF	; 255
+ 818:	85 83       	std	Z+5, r24	; 0x05
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:59
+  _enable_pin = enable;
+ 81a:	81 e0       	ldi	r24, 0x01	; 1
+ 81c:	86 83       	std	Z+6, r24	; 0x06
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:61
+  
+  _data_pins[0] = d0;
+ 81e:	82 e0       	ldi	r24, 0x02	; 2
+ 820:	87 83       	std	Z+7, r24	; 0x07
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:62
+  _data_pins[1] = d1;
+ 822:	83 e0       	ldi	r24, 0x03	; 3
+ 824:	80 87       	std	Z+8, r24	; 0x08
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:63
+  _data_pins[2] = d2;
+ 826:	8a e0       	ldi	r24, 0x0A	; 10
+ 828:	81 87       	std	Z+9, r24	; 0x09
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:64
+  _data_pins[3] = d3; 
+ 82a:	89 e0       	ldi	r24, 0x09	; 9
+ 82c:	82 87       	std	Z+10, r24	; 0x0a
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:65
+  _data_pins[4] = d4;
+ 82e:	13 86       	std	Z+11, r1	; 0x0b
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:66
+  _data_pins[5] = d5;
+ 830:	14 86       	std	Z+12, r1	; 0x0c
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:67
+  _data_pins[6] = d6;
+ 832:	15 86       	std	Z+13, r1	; 0x0d
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:68
+  _data_pins[7] = d7; 
+ 834:	16 86       	std	Z+14, r1	; 0x0e
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:71
+
+  if (fourbitmode)
+    _displayfunction = LCD_4BITMODE | LCD_1LINE | LCD_5x8DOTS;
+ 836:	17 86       	std	Z+15, r1	; 0x0f
+C:\Program Files\arduino-1.8.19\libraries\LiquidCrystal\src/LiquidCrystal.cpp:75
+  else 
+    _displayfunction = LCD_8BITMODE | LCD_1LINE | LCD_5x8DOTS;
+  
+  begin(16, 1);  
+ 838:	81 e0       	ldi	r24, 0x01	; 1
+ 83a:	92 cd       	rjmp	.-1244   	; 0x360 <LiquidCrystal::begin(unsigned char, unsigned char, unsigned char) [clone .constprop.12]>
+
+0000083c <__tablejump2__>:
+__tablejump2__():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2296
+ 83c:	ee 0f       	add	r30, r30
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2297
+ 83e:	ff 1f       	adc	r31, r31
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2328
+ 840:	05 90       	lpm	r0, Z+
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2329
+ 842:	f4 91       	lpm	r31, Z
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2330
+ 844:	e0 2d       	mov	r30, r0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2331
+ 846:	09 94       	ijmp
+
+00000848 <_exit>:
+exit():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+ 848:	f8 94       	cli
+
+0000084a <__stop_program>:
+__stop_program():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2280
+ 84a:	ff cf       	rjmp	.-2      	; 0x84a <__stop_program>
